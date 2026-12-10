@@ -1,0 +1,6 @@
+{
+  "name": "RescueNet AI",
+  "description": "AI-powered emergency response and disaster supply chain coordination command center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

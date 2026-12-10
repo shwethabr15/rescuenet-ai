@@ -1,0 +1,5237 @@
+{
+  "state": {
+    "demoMode": true,
+    "simulatedVehicleMovement": true,
+    "users": [
+      {
+        "id": "usr-admin-1",
+        "name": "Dr. Kavitha Rao",
+        "email": "admin@rescuenet.gov.in",
+        "role": "ADMIN",
+        "organization": "Karnataka State Disaster Management Authority",
+        "assignedRegion": "Statewide Command (Bengaluru HQ)",
+        "active": true,
+        "createdAt": "2026-12-09T05:39:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "usr-ngo-1",
+        "name": "Rohan Deshmukh",
+        "email": "ngo@rescuenet.org",
+        "role": "RELIEF_ORGANIZATION",
+        "organization": "Sahyadri Relief & Rapid Aid Foundation",
+        "assignedRegion": "Bengaluru & Mysuru Corridor",
+        "active": true,
+        "createdAt": "2026-12-09T09:39:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "usr-vol-1",
+        "name": "Arjun Nair",
+        "email": "volunteer@rescuenet.org",
+        "role": "VOLUNTEER",
+        "organization": "Civil Defence Rapid Transport Unit",
+        "assignedRegion": "Bengaluru East & Coastal Express",
+        "active": true,
+        "createdAt": "2026-12-09T14:39:26.271Z",
+        "isDemo": true
+      }
+    ],
+    "disasters": [
+      {
+        "id": "dis-1",
+        "title": "Urban Flash Flood in Bengaluru South-East Basin",
+        "type": "Flood",
+        "region": "Bengaluru (Bellandur, HSR & Koramangala)",
+        "lat": 12.9279,
+        "lng": 77.6271,
+        "radiusMeters": 4200,
+        "severity": "Critical",
+        "peopleAffected": 14800,
+        "status": "Active",
+        "description": "Overflowing Bellandur and Varthur lake storm drains following intense overnight cloudburst. Ground-floor apartments and low-lying arterial roads submerged up to 1.4 meters.",
+        "reportedAt": "2026-12-10T01:59:26.271Z",
+        "weather": {
+          "tempC": 22.4,
+          "rainfallMm": 118,
+          "windKmh": 34,
+          "humidityPct": 94,
+          "alertLabel": "Red Alert: Extreme Urban Runoff & Waterlogging",
+          "floodRiskIndex": "Severe",
+          "source": "Simulated Demo Weather",
+          "updatedAt": "2026-12-10T05:31:26.271Z"
+        },
+        "aiRiskSummary": "Simulated telemetry indicates severe drainage bottleneck along Outer Ring Road. High priority for drinking water, sanitation kits, and amphibious boat support.",
+        "isDemo": true
+      },
+      {
+        "id": "dis-2",
+        "title": "Cyclone Alert Along Coastal Karnataka Belt",
+        "type": "Cyclone",
+        "region": "Coastal Karnataka (Mangaluru & Udupi)",
+        "lat": 12.9141,
+        "lng": 74.856,
+        "radiusMeters": 7500,
+        "severity": "High",
+        "peopleAffected": 9200,
+        "status": "Active",
+        "description": "Deep depression intensifying 65 km off Mangaluru coast causing storm surge, power line outages, and coastal fishing hamlet evacuations.",
+        "reportedAt": "2026-12-09T23:39:26.271Z",
+        "weather": {
+          "tempC": 25.1,
+          "rainfallMm": 86,
+          "windKmh": 78,
+          "humidityPct": 91,
+          "alertLabel": "Orange Cyclone Warning: Gale Force Gusts 75+ km/h",
+          "floodRiskIndex": "High",
+          "source": "Simulated Demo Weather",
+          "updatedAt": "2026-12-10T05:27:26.271Z"
+        },
+        "aiRiskSummary": "Coastal road NH-66 vulnerable to fallen trees and tidal surge. Pre-position dry food packets, blankets, and trauma first-aid kits at Mangaluru Relief Center.",
+        "isDemo": true
+      },
+      {
+        "id": "dis-3",
+        "title": "Landslide Risk in Kodagu Hilly Terrain",
+        "type": "Landslide",
+        "region": "Kodagu & Western Ghats (Madikeri Sector)",
+        "lat": 12.4244,
+        "lng": 75.7382,
+        "radiusMeters": 5200,
+        "severity": "Moderate",
+        "peopleAffected": 3450,
+        "status": "Monitoring",
+        "description": "Soil saturation exceeding 88% on steep slopes near Madikeri-Sullia ghat road. Minor mudslides reported; hillside settlements advised to relocate to town shelters.",
+        "reportedAt": "2026-12-09T21:09:26.271Z",
+        "weather": {
+          "tempC": 19.2,
+          "rainfallMm": 64,
+          "windKmh": 28,
+          "humidityPct": 96,
+          "alertLabel": "Yellow Watch: Slope Instability & Ghat Road Caution",
+          "floodRiskIndex": "High",
+          "source": "Simulated Demo Weather",
+          "updatedAt": "2026-12-10T05:24:26.271Z"
+        },
+        "aiRiskSummary": "Avoid heavy multi-axle trucks on steep hairpin turns. Dispatch 4x4 rapid pickups with rescue equipment, thermal blankets, and medicine kits from Mysuru.",
+        "isDemo": true
+      }
+    ],
+    "warehouses": [
+      {
+        "id": "wh-blr",
+        "name": "Bengaluru Central Relief Warehouse",
+        "city": "Bengaluru (Yeshwanthpur Logistics Hub)",
+        "lat": 13.0285,
+        "lng": 77.5409,
+        "capacityUnits": 5000,
+        "managerOrg": "KSDMA Central Logistics",
+        "contact": "+91-80-2225-8800",
+        "isDemo": true
+      },
+      {
+        "id": "wh-mys",
+        "name": "Mysuru Emergency Supply Center",
+        "city": "Mysuru (Hebbal Industrial Depot)",
+        "lat": 12.3536,
+        "lng": 76.6122,
+        "capacityUnits": 3500,
+        "managerOrg": "Sahyadri Relief & Rapid Aid Foundation",
+        "contact": "+91-821-244-1199",
+        "isDemo": true
+      },
+      {
+        "id": "wh-mlr",
+        "name": "Mangaluru Relief Distribution Center",
+        "city": "Mangaluru (Baikampady Port Zone)",
+        "lat": 12.9522,
+        "lng": 74.8211,
+        "capacityUnits": 4000,
+        "managerOrg": "Coastal Civil Defence Logistics",
+        "contact": "+91-824-240-7744",
+        "isDemo": true
+      }
+    ],
+    "facilities": [
+      {
+        "id": "fac-1",
+        "name": "Koramangala Indoor Relief Shelter",
+        "kind": "Shelter",
+        "city": "Bengaluru",
+        "lat": 12.9345,
+        "lng": 77.6215,
+        "capacity": 1200,
+        "occupancy": 940,
+        "contact": "+91-80-2553-1010",
+        "isDemo": true
+      },
+      {
+        "id": "fac-2",
+        "name": "St. John’s Emergency Trauma Hospital",
+        "kind": "Hospital",
+        "city": "Bengaluru",
+        "lat": 12.9296,
+        "lng": 77.6203,
+        "capacity": 600,
+        "occupancy": 485,
+        "contact": "+91-80-2206-5000",
+        "isDemo": true
+      },
+      {
+        "id": "fac-3",
+        "name": "Wenlock District Emergency Hospital",
+        "kind": "Hospital",
+        "city": "Mangaluru",
+        "lat": 12.8685,
+        "lng": 74.8431,
+        "capacity": 500,
+        "occupancy": 340,
+        "contact": "+91-824-241-3200",
+        "isDemo": true
+      },
+      {
+        "id": "fac-4",
+        "name": "Mysuru Town Hall Relief Camp",
+        "kind": "Shelter",
+        "city": "Mysuru",
+        "lat": 12.3075,
+        "lng": 76.6531,
+        "capacity": 900,
+        "occupancy": 410,
+        "contact": "+91-821-242-8811",
+        "isDemo": true
+      },
+      {
+        "id": "fac-5",
+        "name": "Madikeri Kodagu District Hospital",
+        "kind": "Hospital",
+        "city": "Madikeri",
+        "lat": 12.4215,
+        "lng": 75.7397,
+        "capacity": 280,
+        "occupancy": 190,
+        "contact": "+91-8272-225-300",
+        "isDemo": true
+      }
+    ],
+    "inventory": [
+      {
+        "id": "inv-water-blr",
+        "name": "Purified Drinking Water Bottles (1L Cases)",
+        "category": "Drinking water",
+        "quantity": 280,
+        "unit": "bottles",
+        "minThreshold": 120,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T05:14:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-water-mys",
+        "name": "Purified Drinking Water Bottles (1L Cases)",
+        "category": "Drinking water",
+        "quantity": 120,
+        "unit": "bottles",
+        "minThreshold": 100,
+        "warehouseId": "wh-mys",
+        "warehouseName": "Mysuru Emergency Supply Center",
+        "lastUpdated": "2026-12-10T04:59:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-water-mlr",
+        "name": "Purified Drinking Water Bottles (1L Cases)",
+        "category": "Drinking water",
+        "quantity": 100,
+        "unit": "bottles",
+        "minThreshold": 110,
+        "warehouseId": "wh-mlr",
+        "warehouseName": "Mangaluru Relief Distribution Center",
+        "lastUpdated": "2026-12-10T05:21:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-food-blr",
+        "name": "High-Energy Ready-to-Eat Food Packets",
+        "category": "Food packets",
+        "quantity": 140,
+        "unit": "packets",
+        "minThreshold": 100,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T05:09:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-food-mlr",
+        "name": "Dry Ration & Ready-to-Eat Food Packets",
+        "category": "Food packets",
+        "quantity": 95,
+        "unit": "packets",
+        "minThreshold": 100,
+        "warehouseId": "wh-mlr",
+        "warehouseName": "Mangaluru Relief Distribution Center",
+        "lastUpdated": "2026-12-10T05:17:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-food-mys",
+        "name": "Emergency Meal Packets",
+        "category": "Food packets",
+        "quantity": 65,
+        "unit": "packets",
+        "minThreshold": 80,
+        "warehouseId": "wh-mys",
+        "warehouseName": "Mysuru Emergency Supply Center",
+        "lastUpdated": "2026-12-10T04:44:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-firstaid-blr",
+        "name": "Trauma & Emergency First-Aid Kits",
+        "category": "First-aid kits",
+        "quantity": 55,
+        "unit": "kits",
+        "minThreshold": 40,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T04:54:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-firstaid-mlr",
+        "name": "Coastal Emergency First-Aid Kits",
+        "category": "First-aid kits",
+        "quantity": 45,
+        "unit": "kits",
+        "minThreshold": 40,
+        "warehouseId": "wh-mlr",
+        "warehouseName": "Mangaluru Relief Distribution Center",
+        "lastUpdated": "2026-12-10T05:07:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-blanket-mys",
+        "name": "Thermal Fleece Relief Blankets",
+        "category": "Blankets",
+        "quantity": 90,
+        "unit": "blankets",
+        "minThreshold": 50,
+        "warehouseId": "wh-mys",
+        "warehouseName": "Mysuru Emergency Supply Center",
+        "lastUpdated": "2026-12-10T04:39:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-blanket-blr",
+        "name": "Waterproof Thermal Blankets",
+        "category": "Blankets",
+        "quantity": 60,
+        "unit": "blankets",
+        "minThreshold": 50,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T04:57:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-med-blr",
+        "name": "Essential Antibiotics & ORS Medicine Kits",
+        "category": "Medicines",
+        "quantity": 110,
+        "unit": "kits",
+        "minThreshold": 60,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T05:24:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-med-mlr",
+        "name": "Antivenom & Waterborne Medicine Kits",
+        "category": "Medicines",
+        "quantity": 90,
+        "unit": "kits",
+        "minThreshold": 50,
+        "warehouseId": "wh-mlr",
+        "warehouseName": "Mangaluru Relief Distribution Center",
+        "lastUpdated": "2026-12-10T05:12:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-clothes-mys",
+        "name": "Dry Emergency Clothing Packs (All Sizes)",
+        "category": "Clothes",
+        "quantity": 140,
+        "unit": "packs",
+        "minThreshold": 60,
+        "warehouseId": "wh-mys",
+        "warehouseName": "Mysuru Emergency Supply Center",
+        "lastUpdated": "2026-12-10T04:09:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-rescue-blr",
+        "name": "Inflatable Life Jackets & Rope Rescue Sets",
+        "category": "Rescue equipment",
+        "quantity": 38,
+        "unit": "sets",
+        "minThreshold": 40,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T05:27:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "inv-sanitation-blr",
+        "name": "Chlorine Tablets & Hygiene Sanitation Kits",
+        "category": "Sanitation kits",
+        "quantity": 85,
+        "unit": "kits",
+        "minThreshold": 75,
+        "warehouseId": "wh-blr",
+        "warehouseName": "Bengaluru Central Relief Warehouse",
+        "lastUpdated": "2026-12-10T05:03:26.271Z",
+        "isDemo": true
+      }
+    ],
+    "vehicles": [
+      {
+        "id": "veh-1",
+        "code": "RN-TRK-01",
+        "type": "4x4 Relief Truck",
+        "driverName": "Arjun Nair",
+        "driverContact": "+91-98450-11221",
+        "assignedVolunteerId": "usr-vol-1",
+        "currentLocationName": "Bellandur Lake Relief Camp",
+        "lat": 12.92751,
+        "lng": 77.676,
+        "destinationName": "Bellandur Lake Relief Camp",
+        "destinationLat": 12.9275,
+        "destinationLng": 77.6761,
+        "assignedRequestId": "req-1",
+        "capacityKg": 3500,
+        "loadKg": 0,
+        "status": "Delivered",
+        "speedKmh": 0,
+        "lastUpdated": "2026-12-10T05:46:52.503Z",
+        "isDemo": true,
+        "etaMinutes": 0,
+        "routeCoordinates": [
+          [
+            12.928035,
+            77.673558
+          ],
+          [
+            12.928052,
+            77.67337
+          ],
+          [
+            12.927896,
+            77.673329
+          ],
+          [
+            12.927191,
+            77.673132
+          ],
+          [
+            12.927214,
+            77.672995
+          ],
+          [
+            12.927266,
+            77.672707
+          ],
+          [
+            12.92729,
+            77.672603
+          ],
+          [
+            12.92735,
+            77.67204
+          ],
+          [
+            12.925809,
+            77.671526
+          ],
+          [
+            12.925283,
+            77.671334
+          ],
+          [
+            12.925166,
+            77.671749
+          ],
+          [
+            12.924749,
+            77.671632
+          ],
+          [
+            12.924724,
+            77.67191
+          ],
+          [
+            12.923992,
+            77.671827
+          ],
+          [
+            12.923947,
+            77.671844
+          ],
+          [
+            12.924167,
+            77.672319
+          ],
+          [
+            12.924258,
+            77.672522
+          ],
+          [
+            12.924281,
+            77.672574
+          ],
+          [
+            12.924632,
+            77.673356
+          ],
+          [
+            12.924731,
+            77.673569
+          ],
+          [
+            12.924808,
+            77.673776
+          ],
+          [
+            12.924877,
+            77.673922
+          ],
+          [
+            12.924895,
+            77.67396
+          ],
+          [
+            12.924936,
+            77.67407
+          ],
+          [
+            12.924951,
+            77.674105
+          ],
+          [
+            12.92496,
+            77.674125
+          ],
+          [
+            12.925002,
+            77.674197
+          ],
+          [
+            12.925058,
+            77.674291
+          ],
+          [
+            12.925091,
+            77.674358
+          ],
+          [
+            12.925375,
+            77.674923
+          ],
+          [
+            12.925383,
+            77.674937
+          ],
+          [
+            12.925413,
+            77.674998
+          ],
+          [
+            12.925434,
+            77.675042
+          ],
+          [
+            12.925472,
+            77.675116
+          ],
+          [
+            12.925494,
+            77.675159
+          ],
+          [
+            12.925662,
+            77.675494
+          ],
+          [
+            12.925722,
+            77.675613
+          ],
+          [
+            12.925739,
+            77.675647
+          ],
+          [
+            12.926016,
+            77.676231
+          ],
+          [
+            12.926069,
+            77.676242
+          ],
+          [
+            12.926754,
+            77.676352
+          ],
+          [
+            12.926814,
+            77.676362
+          ],
+          [
+            12.927083,
+            77.676415
+          ],
+          [
+            12.927282,
+            77.676447
+          ],
+          [
+            12.927343,
+            77.675988
+          ],
+          [
+            12.927508,
+            77.676002
+          ]
+        ],
+        "routeProgressIndex": 45,
+        "sourceWarehouseName": "Bengaluru Central Relief Warehouse"
+      },
+      {
+        "id": "veh-2",
+        "code": "RN-AMB-02",
+        "type": "Medical Ambulance",
+        "driverName": "Meera Shetty",
+        "driverContact": "+91-98451-33412",
+        "currentLocationName": "Ullal Coastal Evacuation Zone",
+        "lat": 12.81598,
+        "lng": 74.8615,
+        "destinationName": "Ullal Coastal Evacuation Zone",
+        "destinationLat": 12.8156,
+        "destinationLng": 74.8615,
+        "assignedRequestId": "req-2",
+        "capacityKg": 1200,
+        "loadKg": 0,
+        "status": "Delivered",
+        "speedKmh": 0,
+        "lastUpdated": "2026-12-10T05:46:52.503Z",
+        "isDemo": true,
+        "etaMinutes": 0,
+        "routeCoordinates": [
+          [
+            12.818669,
+            74.860058
+          ],
+          [
+            12.818669,
+            74.860058
+          ],
+          [
+            12.818613,
+            74.860128
+          ],
+          [
+            12.81821,
+            74.860371
+          ],
+          [
+            12.817674,
+            74.859199
+          ],
+          [
+            12.817588,
+            74.858955
+          ],
+          [
+            12.817218,
+            74.858917
+          ],
+          [
+            12.817183,
+            74.858913
+          ],
+          [
+            12.816739,
+            74.85886
+          ],
+          [
+            12.816614,
+            74.858856
+          ],
+          [
+            12.816125,
+            74.858836
+          ],
+          [
+            12.816118,
+            74.85889
+          ],
+          [
+            12.81611,
+            74.858941
+          ],
+          [
+            12.816107,
+            74.859019
+          ],
+          [
+            12.816106,
+            74.859104
+          ],
+          [
+            12.816101,
+            74.859169
+          ],
+          [
+            12.816095,
+            74.859243
+          ],
+          [
+            12.816093,
+            74.859305
+          ],
+          [
+            12.816089,
+            74.859365
+          ],
+          [
+            12.816084,
+            74.859441
+          ],
+          [
+            12.816084,
+            74.859522
+          ],
+          [
+            12.816073,
+            74.85963
+          ],
+          [
+            12.816068,
+            74.859717
+          ],
+          [
+            12.81606,
+            74.859811
+          ],
+          [
+            12.816058,
+            74.859893
+          ],
+          [
+            12.816056,
+            74.859985
+          ],
+          [
+            12.816054,
+            74.860054
+          ],
+          [
+            12.816051,
+            74.86013
+          ],
+          [
+            12.816047,
+            74.860207
+          ],
+          [
+            12.816047,
+            74.860276
+          ],
+          [
+            12.816046,
+            74.860367
+          ],
+          [
+            12.816027,
+            74.860509
+          ],
+          [
+            12.816027,
+            74.860548
+          ],
+          [
+            12.816024,
+            74.860655
+          ],
+          [
+            12.816017,
+            74.860742
+          ],
+          [
+            12.816017,
+            74.860803
+          ],
+          [
+            12.816013,
+            74.860881
+          ],
+          [
+            12.816011,
+            74.860962
+          ],
+          [
+            12.816007,
+            74.861036
+          ],
+          [
+            12.816005,
+            74.861115
+          ],
+          [
+            12.815998,
+            74.8612
+          ],
+          [
+            12.815995,
+            74.86127
+          ],
+          [
+            12.815994,
+            74.861359
+          ],
+          [
+            12.81599,
+            74.861421
+          ],
+          [
+            12.815985,
+            74.861496
+          ]
+        ],
+        "routeProgressIndex": 44,
+        "sourceWarehouseName": "Mangaluru Relief Distribution Center"
+      },
+      {
+        "id": "veh-3",
+        "code": "RN-VAN-03",
+        "type": "Heavy Cargo Van",
+        "driverName": "Suresh Gowda",
+        "driverContact": "+91-99001-55210",
+        "currentLocationName": "Bengaluru Central Relief Warehouse",
+        "lat": 13.0285,
+        "lng": 77.5409,
+        "capacityKg": 4200,
+        "loadKg": 0,
+        "status": "Available",
+        "speedKmh": 0,
+        "lastUpdated": "2026-12-10T05:29:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "veh-4",
+        "code": "RN-PKP-04",
+        "type": "Rapid Supply Pickup",
+        "driverName": "Kiran Hegde",
+        "driverContact": "+91-97412-88701",
+        "currentLocationName": "En route to Madikeri Hilltop Shelter (84%)",
+        "lat": 12.43203,
+        "lng": 75.74518,
+        "destinationName": "Madikeri Hilltop Shelter",
+        "destinationLat": 12.4244,
+        "destinationLng": 75.7382,
+        "assignedRequestId": "req-6",
+        "capacityKg": 1800,
+        "loadKg": 1350,
+        "status": "Delayed",
+        "speedKmh": 16,
+        "lastUpdated": "2026-12-10T05:47:43.515Z",
+        "isDemo": true,
+        "etaMinutes": 2,
+        "routeCoordinates": [
+          [
+            12.416833,
+            75.7773
+          ],
+          [
+            12.417151,
+            75.776941
+          ],
+          [
+            12.417207,
+            75.776897
+          ],
+          [
+            12.417246,
+            75.776857
+          ],
+          [
+            12.417262,
+            75.776823
+          ],
+          [
+            12.417282,
+            75.776785
+          ],
+          [
+            12.417278,
+            75.776733
+          ],
+          [
+            12.417257,
+            75.776696
+          ],
+          [
+            12.417232,
+            75.776674
+          ],
+          [
+            12.417193,
+            75.776662
+          ],
+          [
+            12.417152,
+            75.776653
+          ],
+          [
+            12.417088,
+            75.776624
+          ],
+          [
+            12.417044,
+            75.776584
+          ],
+          [
+            12.417001,
+            75.776515
+          ],
+          [
+            12.416978,
+            75.776469
+          ],
+          [
+            12.416976,
+            75.776366
+          ],
+          [
+            12.416975,
+            75.776233
+          ],
+          [
+            12.416957,
+            75.776146
+          ],
+          [
+            12.416946,
+            75.776071
+          ],
+          [
+            12.416902,
+            75.775951
+          ],
+          [
+            12.416847,
+            75.775866
+          ],
+          [
+            12.416785,
+            75.775788
+          ],
+          [
+            12.416708,
+            75.775673
+          ],
+          [
+            12.416673,
+            75.77559
+          ],
+          [
+            12.41668,
+            75.775541
+          ],
+          [
+            12.416694,
+            75.775493
+          ],
+          [
+            12.416717,
+            75.775461
+          ],
+          [
+            12.416751,
+            75.77543
+          ],
+          [
+            12.416797,
+            75.775421
+          ],
+          [
+            12.416879,
+            75.775421
+          ],
+          [
+            12.416996,
+            75.77545
+          ],
+          [
+            12.417134,
+            75.775468
+          ],
+          [
+            12.417209,
+            75.775464
+          ],
+          [
+            12.417383,
+            75.775468
+          ],
+          [
+            12.417456,
+            75.775459
+          ],
+          [
+            12.417539,
+            75.775459
+          ],
+          [
+            12.417823,
+            75.775461
+          ],
+          [
+            12.418093,
+            75.775435
+          ],
+          [
+            12.418245,
+            75.775395
+          ],
+          [
+            12.418409,
+            75.775322
+          ],
+          [
+            12.41874,
+            75.775123
+          ],
+          [
+            12.418934,
+            75.775021
+          ],
+          [
+            12.419076,
+            75.775006
+          ],
+          [
+            12.41922,
+            75.774995
+          ],
+          [
+            12.419287,
+            75.774964
+          ],
+          [
+            12.419479,
+            75.774999
+          ],
+          [
+            12.41975,
+            75.775064
+          ],
+          [
+            12.419834,
+            75.775099
+          ],
+          [
+            12.420116,
+            75.775152
+          ],
+          [
+            12.420318,
+            75.775172
+          ],
+          [
+            12.420508,
+            75.775157
+          ],
+          [
+            12.42068,
+            75.775155
+          ],
+          [
+            12.420852,
+            75.775179
+          ],
+          [
+            12.420948,
+            75.77521
+          ],
+          [
+            12.421012,
+            75.775204
+          ],
+          [
+            12.421099,
+            75.775188
+          ],
+          [
+            12.42114,
+            75.775181
+          ],
+          [
+            12.421184,
+            75.775177
+          ],
+          [
+            12.421356,
+            75.775152
+          ],
+          [
+            12.421431,
+            75.775153
+          ],
+          [
+            12.421486,
+            75.775152
+          ],
+          [
+            12.421605,
+            75.775188
+          ],
+          [
+            12.421663,
+            75.775206
+          ],
+          [
+            12.421976,
+            75.775372
+          ],
+          [
+            12.422052,
+            75.775411
+          ],
+          [
+            12.422118,
+            75.775468
+          ],
+          [
+            12.422302,
+            75.775553
+          ],
+          [
+            12.422425,
+            75.775586
+          ],
+          [
+            12.422473,
+            75.775606
+          ],
+          [
+            12.422867,
+            75.775842
+          ],
+          [
+            12.423129,
+            75.776042
+          ],
+          [
+            12.423181,
+            75.776102
+          ],
+          [
+            12.423317,
+            75.776202
+          ],
+          [
+            12.423433,
+            75.776267
+          ],
+          [
+            12.423569,
+            75.776338
+          ],
+          [
+            12.423674,
+            75.776429
+          ],
+          [
+            12.423718,
+            75.776462
+          ],
+          [
+            12.423773,
+            75.776522
+          ],
+          [
+            12.423926,
+            75.776644
+          ],
+          [
+            12.4242,
+            75.776752
+          ],
+          [
+            12.42433,
+            75.776748
+          ],
+          [
+            12.424373,
+            75.776757
+          ],
+          [
+            12.424625,
+            75.776735
+          ],
+          [
+            12.424815,
+            75.77677
+          ],
+          [
+            12.424911,
+            75.776819
+          ],
+          [
+            12.425504,
+            75.776934
+          ],
+          [
+            12.425699,
+            75.776943
+          ],
+          [
+            12.425838,
+            75.776943
+          ],
+          [
+            12.425942,
+            75.776917
+          ],
+          [
+            12.426154,
+            75.776846
+          ],
+          [
+            12.426323,
+            75.776752
+          ],
+          [
+            12.426579,
+            75.776584
+          ],
+          [
+            12.426726,
+            75.776526
+          ],
+          [
+            12.426839,
+            75.776504
+          ],
+          [
+            12.427008,
+            75.776504
+          ],
+          [
+            12.427194,
+            75.776615
+          ],
+          [
+            12.427354,
+            75.776681
+          ],
+          [
+            12.427406,
+            75.776695
+          ],
+          [
+            12.427503,
+            75.776678
+          ],
+          [
+            12.427666,
+            75.776666
+          ],
+          [
+            12.427805,
+            75.776647
+          ],
+          [
+            12.42786,
+            75.776632
+          ],
+          [
+            12.427891,
+            75.77663
+          ],
+          [
+            12.428043,
+            75.776632
+          ],
+          [
+            12.428115,
+            75.776604
+          ],
+          [
+            12.428213,
+            75.776618
+          ],
+          [
+            12.428279,
+            75.776624
+          ],
+          [
+            12.428361,
+            75.776598
+          ],
+          [
+            12.428309,
+            75.776468
+          ],
+          [
+            12.428316,
+            75.776216
+          ],
+          [
+            12.428379,
+            75.775922
+          ],
+          [
+            12.428452,
+            75.775546
+          ],
+          [
+            12.42857,
+            75.775285
+          ],
+          [
+            12.428779,
+            75.775022
+          ],
+          [
+            12.428869,
+            75.774857
+          ],
+          [
+            12.428922,
+            75.774668
+          ],
+          [
+            12.428949,
+            75.774374
+          ],
+          [
+            12.428914,
+            75.774022
+          ],
+          [
+            12.428679,
+            75.773558
+          ],
+          [
+            12.428628,
+            75.77331
+          ],
+          [
+            12.428737,
+            75.77298
+          ],
+          [
+            12.428922,
+            75.772594
+          ],
+          [
+            12.429038,
+            75.77222
+          ],
+          [
+            12.429331,
+            75.771566
+          ],
+          [
+            12.429684,
+            75.770931
+          ],
+          [
+            12.430096,
+            75.770278
+          ],
+          [
+            12.430142,
+            75.769977
+          ],
+          [
+            12.430127,
+            75.769734
+          ],
+          [
+            12.430106,
+            75.769405
+          ],
+          [
+            12.430079,
+            75.769031
+          ],
+          [
+            12.430076,
+            75.768772
+          ],
+          [
+            12.430222,
+            75.767986
+          ],
+          [
+            12.430197,
+            75.767618
+          ],
+          [
+            12.430288,
+            75.767301
+          ],
+          [
+            12.43034,
+            75.766893
+          ],
+          [
+            12.430273,
+            75.766734
+          ],
+          [
+            12.429743,
+            75.766239
+          ],
+          [
+            12.429383,
+            75.765627
+          ],
+          [
+            12.429033,
+            75.764349
+          ],
+          [
+            12.428847,
+            75.763557
+          ],
+          [
+            12.428707,
+            75.762926
+          ],
+          [
+            12.428574,
+            75.762367
+          ],
+          [
+            12.428395,
+            75.761876
+          ],
+          [
+            12.428243,
+            75.76168
+          ],
+          [
+            12.428085,
+            75.761512
+          ],
+          [
+            12.42763,
+            75.761082
+          ],
+          [
+            12.427522,
+            75.760956
+          ],
+          [
+            12.427488,
+            75.760866
+          ],
+          [
+            12.427491,
+            75.760754
+          ],
+          [
+            12.427566,
+            75.76066
+          ],
+          [
+            12.427699,
+            75.760477
+          ],
+          [
+            12.427771,
+            75.760247
+          ],
+          [
+            12.427742,
+            75.760047
+          ],
+          [
+            12.427646,
+            75.759886
+          ],
+          [
+            12.427419,
+            75.759631
+          ],
+          [
+            12.427382,
+            75.759514
+          ],
+          [
+            12.427313,
+            75.759253
+          ],
+          [
+            12.42729,
+            75.759074
+          ],
+          [
+            12.427334,
+            75.758921
+          ],
+          [
+            12.427499,
+            75.758747
+          ],
+          [
+            12.427802,
+            75.758465
+          ],
+          [
+            12.427924,
+            75.758395
+          ],
+          [
+            12.428098,
+            75.758351
+          ],
+          [
+            12.428354,
+            75.758425
+          ],
+          [
+            12.42852,
+            75.758461
+          ],
+          [
+            12.428764,
+            75.758445
+          ],
+          [
+            12.428883,
+            75.758472
+          ],
+          [
+            12.429153,
+            75.758606
+          ],
+          [
+            12.429339,
+            75.758606
+          ],
+          [
+            12.429631,
+            75.758539
+          ],
+          [
+            12.429802,
+            75.758474
+          ],
+          [
+            12.430156,
+            75.758293
+          ],
+          [
+            12.43045,
+            75.758282
+          ],
+          [
+            12.430551,
+            75.758239
+          ],
+          [
+            12.43064,
+            75.758143
+          ],
+          [
+            12.430675,
+            75.758
+          ],
+          [
+            12.430574,
+            75.757164
+          ],
+          [
+            12.430559,
+            75.756948
+          ],
+          [
+            12.43068,
+            75.756711
+          ],
+          [
+            12.430696,
+            75.756584
+          ],
+          [
+            12.430644,
+            75.756429
+          ],
+          [
+            12.430542,
+            75.756349
+          ],
+          [
+            12.430172,
+            75.7562
+          ],
+          [
+            12.430115,
+            75.756133
+          ],
+          [
+            12.430094,
+            75.75603
+          ],
+          [
+            12.430095,
+            75.755844
+          ],
+          [
+            12.430062,
+            75.75567
+          ],
+          [
+            12.430032,
+            75.755529
+          ],
+          [
+            12.430059,
+            75.755424
+          ],
+          [
+            12.430162,
+            75.755335
+          ],
+          [
+            12.430314,
+            75.755178
+          ],
+          [
+            12.430412,
+            75.754996
+          ],
+          [
+            12.430435,
+            75.754869
+          ],
+          [
+            12.430459,
+            75.754611
+          ],
+          [
+            12.430496,
+            75.754512
+          ],
+          [
+            12.430678,
+            75.754286
+          ],
+          [
+            12.430783,
+            75.754119
+          ],
+          [
+            12.430815,
+            75.7539
+          ],
+          [
+            12.430926,
+            75.75385
+          ],
+          [
+            12.431256,
+            75.753757
+          ],
+          [
+            12.431585,
+            75.753562
+          ],
+          [
+            12.431778,
+            75.753401
+          ],
+          [
+            12.431944,
+            75.753263
+          ],
+          [
+            12.43224,
+            75.75294
+          ],
+          [
+            12.432503,
+            75.75249
+          ],
+          [
+            12.432804,
+            75.751957
+          ],
+          [
+            12.43289,
+            75.751737
+          ],
+          [
+            12.432986,
+            75.751627
+          ],
+          [
+            12.433015,
+            75.751494
+          ],
+          [
+            12.433039,
+            75.751422
+          ],
+          [
+            12.433212,
+            75.751097
+          ],
+          [
+            12.433326,
+            75.750628
+          ],
+          [
+            12.433356,
+            75.750366
+          ],
+          [
+            12.433345,
+            75.750183
+          ],
+          [
+            12.433294,
+            75.749983
+          ],
+          [
+            12.433108,
+            75.749608
+          ],
+          [
+            12.433064,
+            75.749409
+          ],
+          [
+            12.433048,
+            75.749287
+          ],
+          [
+            12.433003,
+            75.749223
+          ],
+          [
+            12.432923,
+            75.749185
+          ],
+          [
+            12.432684,
+            75.749162
+          ],
+          [
+            12.432518,
+            75.74907
+          ],
+          [
+            12.432212,
+            75.748722
+          ],
+          [
+            12.432137,
+            75.748573
+          ],
+          [
+            12.43206,
+            75.748477
+          ],
+          [
+            12.431924,
+            75.748391
+          ],
+          [
+            12.431779,
+            75.748263
+          ],
+          [
+            12.431713,
+            75.748097
+          ],
+          [
+            12.431791,
+            75.747921
+          ],
+          [
+            12.431917,
+            75.747796
+          ],
+          [
+            12.43206,
+            75.747772
+          ],
+          [
+            12.432521,
+            75.747951
+          ],
+          [
+            12.432652,
+            75.747933
+          ],
+          [
+            12.432733,
+            75.747824
+          ],
+          [
+            12.432731,
+            75.747691
+          ],
+          [
+            12.432658,
+            75.747592
+          ],
+          [
+            12.432281,
+            75.747186
+          ],
+          [
+            12.432174,
+            75.747
+          ],
+          [
+            12.432081,
+            75.746749
+          ],
+          [
+            12.432059,
+            75.746649
+          ],
+          [
+            12.43206,
+            75.746548
+          ],
+          [
+            12.432083,
+            75.746377
+          ],
+          [
+            12.432092,
+            75.74625
+          ],
+          [
+            12.432064,
+            75.746149
+          ],
+          [
+            12.432012,
+            75.746045
+          ],
+          [
+            12.431984,
+            75.745933
+          ],
+          [
+            12.431967,
+            75.74562
+          ],
+          [
+            12.432037,
+            75.745313
+          ],
+          [
+            12.432026,
+            75.745179
+          ],
+          [
+            12.431976,
+            75.745077
+          ],
+          [
+            12.431849,
+            75.744877
+          ],
+          [
+            12.431819,
+            75.744756
+          ],
+          [
+            12.431824,
+            75.744643
+          ],
+          [
+            12.431886,
+            75.744495
+          ],
+          [
+            12.432026,
+            75.74436
+          ],
+          [
+            12.432262,
+            75.744247
+          ],
+          [
+            12.432343,
+            75.744233
+          ],
+          [
+            12.432411,
+            75.74425
+          ],
+          [
+            12.432644,
+            75.744447
+          ],
+          [
+            12.432709,
+            75.744482
+          ],
+          [
+            12.432776,
+            75.744458
+          ],
+          [
+            12.432807,
+            75.744399
+          ],
+          [
+            12.432803,
+            75.744325
+          ],
+          [
+            12.432599,
+            75.743752
+          ],
+          [
+            12.432586,
+            75.743646
+          ],
+          [
+            12.432609,
+            75.743529
+          ],
+          [
+            12.432754,
+            75.743048
+          ],
+          [
+            12.432881,
+            75.742804
+          ],
+          [
+            12.432972,
+            75.742683
+          ],
+          [
+            12.433387,
+            75.742265
+          ],
+          [
+            12.43341,
+            75.742187
+          ],
+          [
+            12.433388,
+            75.742123
+          ],
+          [
+            12.432987,
+            75.74152
+          ],
+          [
+            12.432617,
+            75.741067
+          ],
+          [
+            12.432425,
+            75.740808
+          ],
+          [
+            12.43236,
+            75.740663
+          ],
+          [
+            12.432342,
+            75.740485
+          ],
+          [
+            12.432306,
+            75.739838
+          ],
+          [
+            12.432296,
+            75.739721
+          ],
+          [
+            12.432255,
+            75.739531
+          ],
+          [
+            12.432193,
+            75.739462
+          ],
+          [
+            12.432031,
+            75.73941
+          ],
+          [
+            12.431982,
+            75.739401
+          ],
+          [
+            12.430823,
+            75.739182
+          ],
+          [
+            12.430629,
+            75.739136
+          ],
+          [
+            12.429184,
+            75.738923
+          ],
+          [
+            12.428948,
+            75.738864
+          ],
+          [
+            12.427997,
+            75.738503
+          ],
+          [
+            12.427861,
+            75.738478
+          ],
+          [
+            12.427705,
+            75.738411
+          ],
+          [
+            12.426701,
+            75.737978
+          ],
+          [
+            12.42665,
+            75.737958
+          ],
+          [
+            12.426296,
+            75.737823
+          ],
+          [
+            12.425867,
+            75.737803
+          ],
+          [
+            12.425202,
+            75.738018
+          ],
+          [
+            12.424752,
+            75.738068
+          ],
+          [
+            12.424465,
+            75.738188
+          ],
+          [
+            12.424454,
+            75.73822
+          ]
+        ],
+        "routeProgressIndex": 248,
+        "sourceWarehouseName": "Mysuru Emergency Supply Center"
+      },
+      {
+        "id": "veh-5",
+        "code": "RN-BOAT-05",
+        "type": "Amphibious Boat Carrier",
+        "driverName": "Prakash Kulkarni",
+        "driverContact": "+91-94480-77123",
+        "currentLocationName": "Mysuru Emergency Supply Center",
+        "lat": 12.3536,
+        "lng": 76.6122,
+        "capacityKg": 2800,
+        "loadKg": 0,
+        "status": "Available",
+        "speedKmh": 0,
+        "lastUpdated": "2026-12-10T05:25:26.271Z",
+        "isDemo": true
+      }
+    ],
+    "requests": [
+      {
+        "id": "req-72561",
+        "requesterName": "Koramangala Ward Volunteer Lead",
+        "contactNumber": "+91-98450-10099",
+        "locationName": "Koramangala, Bengaluru",
+        "lat": 12.9352,
+        "lng": 77.6245,
+        "disasterType": "Flood",
+        "peopleAffected": 100,
+        "requiredSupplies": [
+          {
+            "category": "Drinking water",
+            "quantity": 100
+          },
+          {
+            "category": "Food packets",
+            "quantity": 100
+          },
+          {
+            "category": "Medicines",
+            "quantity": 30
+          }
+        ],
+        "description": "Flash flooding affecting 100 residents in Koramangala.",
+        "urgency": "Critical",
+        "status": "Under Review",
+        "createdAt": "2026-12-10T05:46:12.561Z",
+        "updatedAt": "2026-12-10T05:46:12.561Z",
+        "isDemo": false,
+        "workflowProposal": {
+          "requestId": "req-72561",
+          "weatherAssessment": {
+            "nearestDisaster": "Urban Flash Flood in Bengaluru South-East Basin",
+            "weatherCondition": "Red Alert: Extreme Urban Runoff & Waterlogging (118mm rain, 34 km/h wind)",
+            "agentSummary": "Red Alert active for Urban Flash Flood in Bengaluru South-East Basin (Critical) with 118mm rain and 34 km/h wind, causing extreme urban runoff and waterlogging."
+          },
+          "urgencyAssessment": {
+            "level": "Critical",
+            "scoreReason": "100 residents are affected by flash flooding in Koramangala under a Red Alert (118mm rain) within a Critical disaster zone.",
+            "recommendedOrg": "KSDMA Central Logistics",
+            "agentSummary": "Request req-72561 reports flash flooding in Koramangala, Bengaluru affecting 100 residents, requiring 100 drinking water cases, 100 food packets, and 30 medicine kits."
+          },
+          "supplyCheck": {
+            "warehouseId": "wh-blr",
+            "warehouseName": "Bengaluru Central Relief Warehouse",
+            "allocations": [
+              {
+                "supplyId": "inv-water-blr",
+                "name": "Purified Drinking Water Bottles (1L Cases)",
+                "category": "Drinking water",
+                "requestedQty": 100,
+                "availableQty": 280,
+                "allocatedQty": 100,
+                "sufficient": true
+              },
+              {
+                "supplyId": "inv-food-blr",
+                "name": "High-Energy Ready-to-Eat Food Packets",
+                "category": "Food packets",
+                "requestedQty": 100,
+                "availableQty": 140,
+                "allocatedQty": 100,
+                "sufficient": true
+              },
+              {
+                "supplyId": "inv-med-blr",
+                "name": "Essential Antibiotics & ORS Medicine Kits",
+                "category": "Medicines",
+                "requestedQty": 30,
+                "availableQty": 110,
+                "allocatedQty": 30,
+                "sufficient": true
+              }
+            ],
+            "agentSummary": "Bengaluru Central Relief Warehouse has sufficient stock to fully allocate 100 water cases (280 available), 100 food packets (140 available), and 30 medicine kits (110 available) with no shortages."
+          },
+          "routePlan": {
+            "originName": "Bengaluru Central Relief Warehouse",
+            "destinationName": "Koramangala, Bengaluru",
+            "distanceKm": 17.7,
+            "etaMinutes": 22,
+            "routeType": "OSRM Live Route",
+            "safetyNote": "Road geometry fetched from OpenStreetMap OSRM. Live floodwater depth or landslide blockage is unverified — confirm passability with local responders.",
+            "coordinates": [
+              [
+                13.028498,
+                77.540899
+              ],
+              [
+                13.028278,
+                77.541279
+              ],
+              [
+                13.028229,
+                77.541362
+              ],
+              [
+                13.028173,
+                77.541459
+              ],
+              [
+                13.028152,
+                77.541496
+              ],
+              [
+                13.028134,
+                77.541525
+              ],
+              [
+                13.028076,
+                77.541633
+              ],
+              [
+                13.028031,
+                77.541715
+              ],
+              [
+                13.027927,
+                77.541906
+              ],
+              [
+                13.027835,
+                77.542066
+              ],
+              [
+                13.027627,
+                77.542464
+              ],
+              [
+                13.027367,
+                77.542923
+              ],
+              [
+                13.027324,
+                77.542997
+              ],
+              [
+                13.027113,
+                77.543355
+              ],
+              [
+                13.027002,
+                77.543541
+              ],
+              [
+                13.026788,
+                77.543901
+              ],
+              [
+                13.026664,
+                77.544118
+              ],
+              [
+                13.026555,
+                77.544304
+              ],
+              [
+                13.026522,
+                77.544356
+              ],
+              [
+                13.026442,
+                77.544506
+              ],
+              [
+                13.026278,
+                77.544792
+              ],
+              [
+                13.026141,
+                77.545034
+              ],
+              [
+                13.026105,
+                77.545099
+              ],
+              [
+                13.026011,
+                77.545261
+              ],
+              [
+                13.025733,
+                77.545753
+              ],
+              [
+                13.025192,
+                77.546709
+              ],
+              [
+                13.024931,
+                77.547169
+              ],
+              [
+                13.024737,
+                77.547512
+              ],
+              [
+                13.024707,
+                77.547572
+              ],
+              [
+                13.024614,
+                77.547735
+              ],
+              [
+                13.024565,
+                77.54782
+              ],
+              [
+                13.024501,
+                77.547933
+              ],
+              [
+                13.024457,
+                77.548008
+              ],
+              [
+                13.024413,
+                77.548086
+              ],
+              [
+                13.024312,
+                77.548265
+              ],
+              [
+                13.024218,
+                77.54843
+              ],
+              [
+                13.024183,
+                77.548492
+              ],
+              [
+                13.024144,
+                77.548561
+              ],
+              [
+                13.023956,
+                77.548891
+              ],
+              [
+                13.023783,
+                77.549146
+              ],
+              [
+                13.023494,
+                77.549639
+              ],
+              [
+                13.023051,
+                77.550352
+              ],
+              [
+                13.022805,
+                77.550806
+              ],
+              [
+                13.022697,
+                77.551028
+              ],
+              [
+                13.022502,
+                77.55132
+              ],
+              [
+                13.022359,
+                77.551483
+              ],
+              [
+                13.022209,
+                77.551636
+              ],
+              [
+                13.022028,
+                77.551779
+              ],
+              [
+                13.021849,
+                77.551905
+              ],
+              [
+                13.021634,
+                77.552036
+              ],
+              [
+                13.021066,
+                77.552331
+              ],
+              [
+                13.019749,
+                77.553042
+              ],
+              [
+                13.019532,
+                77.553143
+              ],
+              [
+                13.019371,
+                77.553208
+              ],
+              [
+                13.019221,
+                77.553257
+              ],
+              [
+                13.01905,
+                77.553303
+              ],
+              [
+                13.018567,
+                77.553524
+              ],
+              [
+                13.018083,
+                77.55374
+              ],
+              [
+                13.017981,
+                77.553788
+              ],
+              [
+                13.017644,
+                77.553867
+              ],
+              [
+                13.016384,
+                77.55412
+              ],
+              [
+                13.016124,
+                77.554148
+              ],
+              [
+                13.015428,
+                77.55407
+              ],
+              [
+                13.014683,
+                77.554106
+              ],
+              [
+                13.014644,
+                77.554107
+              ],
+              [
+                13.014039,
+                77.554111
+              ],
+              [
+                13.014,
+                77.554112
+              ],
+              [
+                13.013789,
+                77.554114
+              ],
+              [
+                13.013708,
+                77.55413
+              ],
+              [
+                13.013624,
+                77.554145
+              ],
+              [
+                13.013449,
+                77.554221
+              ],
+              [
+                13.013379,
+                77.554277
+              ],
+              [
+                13.013207,
+                77.554382
+              ],
+              [
+                13.013115,
+                77.554417
+              ],
+              [
+                13.01301,
+                77.554426
+              ],
+              [
+                13.01263,
+                77.55446
+              ],
+              [
+                13.012361,
+                77.554484
+              ],
+              [
+                13.012241,
+                77.55449
+              ],
+              [
+                13.012199,
+                77.554492
+              ],
+              [
+                13.012168,
+                77.554492
+              ],
+              [
+                13.012044,
+                77.554493
+              ],
+              [
+                13.012029,
+                77.554494
+              ],
+              [
+                13.011708,
+                77.554498
+              ],
+              [
+                13.011683,
+                77.554499
+              ],
+              [
+                13.010219,
+                77.554485
+              ],
+              [
+                13.009998,
+                77.554489
+              ],
+              [
+                13.009934,
+                77.55449
+              ],
+              [
+                13.009757,
+                77.55449
+              ],
+              [
+                13.009496,
+                77.554452
+              ],
+              [
+                13.009373,
+                77.55445
+              ],
+              [
+                13.008514,
+                77.554436
+              ],
+              [
+                13.008455,
+                77.554435
+              ],
+              [
+                13.007995,
+                77.554427
+              ],
+              [
+                13.007327,
+                77.554412
+              ],
+              [
+                13.00718,
+                77.554409
+              ],
+              [
+                13.007106,
+                77.554406
+              ],
+              [
+                13.007027,
+                77.554404
+              ],
+              [
+                13.006884,
+                77.5544
+              ],
+              [
+                13.006621,
+                77.554387
+              ],
+              [
+                13.006169,
+                77.554295
+              ],
+              [
+                13.00608,
+                77.554277
+              ],
+              [
+                13.006012,
+                77.55426
+              ],
+              [
+                13.00579,
+                77.554204
+              ],
+              [
+                13.005486,
+                77.554126
+              ],
+              [
+                13.004907,
+                77.55398
+              ],
+              [
+                13.004518,
+                77.553882
+              ],
+              [
+                13.004487,
+                77.553874
+              ],
+              [
+                13.004405,
+                77.553854
+              ],
+              [
+                13.00428,
+                77.553815
+              ],
+              [
+                13.003815,
+                77.553693
+              ],
+              [
+                13.003419,
+                77.553586
+              ],
+              [
+                13.003094,
+                77.553497
+              ],
+              [
+                13.002371,
+                77.55331
+              ],
+              [
+                13.001893,
+                77.553275
+              ],
+              [
+                13.001574,
+                77.553236
+              ],
+              [
+                13.001343,
+                77.553192
+              ],
+              [
+                13.001058,
+                77.553127
+              ],
+              [
+                13.00031,
+                77.552893
+              ],
+              [
+                13.000111,
+                77.552857
+              ],
+              [
+                12.999607,
+                77.552742
+              ],
+              [
+                12.99948,
+                77.55273
+              ],
+              [
+                12.999196,
+                77.552761
+              ],
+              [
+                12.998648,
+                77.552944
+              ],
+              [
+                12.99848,
+                77.553005
+              ],
+              [
+                12.998344,
+                77.553043
+              ],
+              [
+                12.998286,
+                77.55306
+              ],
+              [
+                12.998179,
+                77.553091
+              ],
+              [
+                12.998128,
+                77.553119
+              ],
+              [
+                12.997554,
+                77.553436
+              ],
+              [
+                12.99732,
+                77.553589
+              ],
+              [
+                12.9971,
+                77.553738
+              ],
+              [
+                12.996916,
+                77.553896
+              ],
+              [
+                12.996599,
+                77.554208
+              ],
+              [
+                12.996383,
+                77.554391
+              ],
+              [
+                12.996064,
+                77.554592
+              ],
+              [
+                12.99543,
+                77.5549
+              ],
+              [
+                12.99491,
+                77.555172
+              ],
+              [
+                12.99461,
+                77.555367
+              ],
+              [
+                12.994235,
+                77.555598
+              ],
+              [
+                12.993916,
+                77.555832
+              ],
+              [
+                12.993451,
+                77.556147
+              ],
+              [
+                12.993276,
+                77.556266
+              ],
+              [
+                12.993119,
+                77.55636
+              ],
+              [
+                12.992438,
+                77.556908
+              ],
+              [
+                12.991635,
+                77.557457
+              ],
+              [
+                12.991047,
+                77.557879
+              ],
+              [
+                12.991021,
+                77.557896
+              ],
+              [
+                12.990998,
+                77.557912
+              ],
+              [
+                12.990966,
+                77.557931
+              ],
+              [
+                12.990924,
+                77.557957
+              ],
+              [
+                12.989709,
+                77.558715
+              ],
+              [
+                12.9889,
+                77.559172
+              ],
+              [
+                12.988283,
+                77.559571
+              ],
+              [
+                12.988101,
+                77.559675
+              ],
+              [
+                12.98796,
+                77.559753
+              ],
+              [
+                12.987801,
+                77.559802
+              ],
+              [
+                12.987691,
+                77.559844
+              ],
+              [
+                12.987422,
+                77.559919
+              ],
+              [
+                12.987244,
+                77.559978
+              ],
+              [
+                12.987058,
+                77.560026
+              ],
+              [
+                12.986876,
+                77.560085
+              ],
+              [
+                12.986525,
+                77.56014
+              ],
+              [
+                12.986504,
+                77.560143
+              ],
+              [
+                12.98584,
+                77.560174
+              ],
+              [
+                12.984777,
+                77.560223
+              ],
+              [
+                12.984559,
+                77.560233
+              ],
+              [
+                12.983893,
+                77.560266
+              ],
+              [
+                12.983696,
+                77.560287
+              ],
+              [
+                12.983527,
+                77.560351
+              ],
+              [
+                12.983456,
+                77.560396
+              ],
+              [
+                12.983385,
+                77.560453
+              ],
+              [
+                12.983368,
+                77.560466
+              ],
+              [
+                12.983316,
+                77.560514
+              ],
+              [
+                12.983259,
+                77.560581
+              ],
+              [
+                12.98316,
+                77.560695
+              ],
+              [
+                12.98307,
+                77.560815
+              ],
+              [
+                12.982977,
+                77.560937
+              ],
+              [
+                12.982909,
+                77.561043
+              ],
+              [
+                12.982842,
+                77.561197
+              ],
+              [
+                12.982832,
+                77.56122
+              ],
+              [
+                12.982683,
+                77.561498
+              ],
+              [
+                12.982642,
+                77.561679
+              ],
+              [
+                12.982637,
+                77.561705
+              ],
+              [
+                12.982597,
+                77.562146
+              ],
+              [
+                12.982598,
+                77.562203
+              ],
+              [
+                12.982621,
+                77.562398
+              ],
+              [
+                12.982623,
+                77.562456
+              ],
+              [
+                12.982616,
+                77.56254
+              ],
+              [
+                12.982599,
+                77.562689
+              ],
+              [
+                12.982595,
+                77.562738
+              ],
+              [
+                12.982571,
+                77.562931
+              ],
+              [
+                12.982553,
+                77.563044
+              ],
+              [
+                12.98247,
+                77.563614
+              ],
+              [
+                12.982305,
+                77.564713
+              ],
+              [
+                12.982294,
+                77.564771
+              ],
+              [
+                12.982252,
+                77.564991
+              ],
+              [
+                12.982092,
+                77.565829
+              ],
+              [
+                12.98205,
+                77.566058
+              ],
+              [
+                12.981962,
+                77.566189
+              ],
+              [
+                12.981972,
+                77.566317
+              ],
+              [
+                12.981976,
+                77.566344
+              ],
+              [
+                12.981984,
+                77.5664
+              ],
+              [
+                12.981996,
+                77.566482
+              ],
+              [
+                12.982018,
+                77.566576
+              ],
+              [
+                12.982035,
+                77.566643
+              ],
+              [
+                12.982363,
+                77.56764
+              ],
+              [
+                12.982376,
+                77.567692
+              ],
+              [
+                12.982443,
+                77.56786
+              ],
+              [
+                12.982455,
+                77.567889
+              ],
+              [
+                12.982473,
+                77.567933
+              ],
+              [
+                12.982493,
+                77.567984
+              ],
+              [
+                12.982548,
+                77.56813
+              ],
+              [
+                12.982623,
+                77.568345
+              ],
+              [
+                12.982649,
+                77.568409
+              ],
+              [
+                12.982685,
+                77.568478
+              ],
+              [
+                12.982699,
+                77.568501
+              ],
+              [
+                12.982782,
+                77.568645
+              ],
+              [
+                12.982798,
+                77.568776
+              ],
+              [
+                12.982813,
+                77.568891
+              ],
+              [
+                12.982813,
+                77.568988
+              ],
+              [
+                12.98276,
+                77.569244
+              ],
+              [
+                12.982723,
+                77.569394
+              ],
+              [
+                12.982672,
+                77.56949
+              ],
+              [
+                12.98256,
+                77.569629
+              ],
+              [
+                12.982379,
+                77.569839
+              ],
+              [
+                12.982304,
+                77.569901
+              ],
+              [
+                12.982149,
+                77.570012
+              ],
+              [
+                12.982104,
+                77.570062
+              ],
+              [
+                12.982071,
+                77.57011
+              ],
+              [
+                12.982047,
+                77.570155
+              ],
+              [
+                12.982025,
+                77.570201
+              ],
+              [
+                12.981622,
+                77.570447
+              ],
+              [
+                12.981537,
+                77.570501
+              ],
+              [
+                12.981285,
+                77.570632
+              ],
+              [
+                12.981214,
+                77.570662
+              ],
+              [
+                12.981134,
+                77.570683
+              ],
+              [
+                12.981051,
+                77.570692
+              ],
+              [
+                12.980969,
+                77.570687
+              ],
+              [
+                12.980879,
+                77.570686
+              ],
+              [
+                12.980801,
+                77.57069
+              ],
+              [
+                12.980731,
+                77.570704
+              ],
+              [
+                12.980664,
+                77.570733
+              ],
+              [
+                12.980562,
+                77.570792
+              ],
+              [
+                12.980487,
+                77.570851
+              ],
+              [
+                12.980426,
+                77.570899
+              ],
+              [
+                12.9804,
+                77.570922
+              ],
+              [
+                12.980336,
+                77.571013
+              ],
+              [
+                12.980244,
+                77.571159
+              ],
+              [
+                12.980205,
+                77.571301
+              ],
+              [
+                12.980204,
+                77.571309
+              ],
+              [
+                12.980186,
+                77.571475
+              ],
+              [
+                12.980222,
+                77.571672
+              ],
+              [
+                12.980295,
+                77.57207
+              ],
+              [
+                12.980311,
+                77.572171
+              ],
+              [
+                12.98032,
+                77.572222
+              ],
+              [
+                12.980354,
+                77.572417
+              ],
+              [
+                12.980369,
+                77.572488
+              ],
+              [
+                12.980393,
+                77.572737
+              ],
+              [
+                12.980438,
+                77.572948
+              ],
+              [
+                12.980498,
+                77.573189
+              ],
+              [
+                12.980506,
+                77.573225
+              ],
+              [
+                12.980586,
+                77.573673
+              ],
+              [
+                12.980657,
+                77.574209
+              ],
+              [
+                12.980701,
+                77.574601
+              ],
+              [
+                12.980713,
+                77.574816
+              ],
+              [
+                12.980709,
+                77.575053
+              ],
+              [
+                12.980671,
+                77.575841
+              ],
+              [
+                12.980594,
+                77.576821
+              ],
+              [
+                12.980586,
+                77.577051
+              ],
+              [
+                12.980568,
+                77.577796
+              ],
+              [
+                12.980549,
+                77.578171
+              ],
+              [
+                12.980511,
+                77.578558
+              ],
+              [
+                12.980498,
+                77.578697
+              ],
+              [
+                12.980454,
+                77.579141
+              ],
+              [
+                12.980414,
+                77.579617
+              ],
+              [
+                12.980377,
+                77.580173
+              ],
+              [
+                12.98032,
+                77.580562
+              ],
+              [
+                12.980249,
+                77.580843
+              ],
+              [
+                12.980155,
+                77.581076
+              ],
+              [
+                12.980027,
+                77.581333
+              ],
+              [
+                12.979764,
+                77.581746
+              ],
+              [
+                12.979747,
+                77.581772
+              ],
+              [
+                12.979699,
+                77.581844
+              ],
+              [
+                12.979634,
+                77.581945
+              ],
+              [
+                12.979544,
+                77.582069
+              ],
+              [
+                12.979042,
+                77.582767
+              ],
+              [
+                12.978767,
+                77.583209
+              ],
+              [
+                12.978595,
+                77.583485
+              ],
+              [
+                12.978113,
+                77.584225
+              ],
+              [
+                12.977834,
+                77.5846
+              ],
+              [
+                12.977336,
+                77.585323
+              ],
+              [
+                12.977188,
+                77.585538
+              ],
+              [
+                12.977182,
+                77.585548
+              ],
+              [
+                12.977154,
+                77.585588
+              ],
+              [
+                12.977017,
+                77.585789
+              ],
+              [
+                12.976898,
+                77.585958
+              ],
+              [
+                12.976859,
+                77.586015
+              ],
+              [
+                12.976834,
+                77.586054
+              ],
+              [
+                12.976597,
+                77.586427
+              ],
+              [
+                12.976421,
+                77.586667
+              ],
+              [
+                12.976224,
+                77.586934
+              ],
+              [
+                12.976176,
+                77.586996
+              ],
+              [
+                12.976158,
+                77.58702
+              ],
+              [
+                12.976137,
+                77.58705
+              ],
+              [
+                12.976095,
+                77.587095
+              ],
+              [
+                12.976041,
+                77.587143
+              ],
+              [
+                12.976063,
+                77.587203
+              ],
+              [
+                12.976065,
+                77.587268
+              ],
+              [
+                12.976044,
+                77.587336
+              ],
+              [
+                12.976012,
+                77.587381
+              ],
+              [
+                12.976003,
+                77.587393
+              ],
+              [
+                12.975945,
+                77.587431
+              ],
+              [
+                12.975917,
+                77.587438
+              ],
+              [
+                12.975877,
+                77.587447
+              ],
+              [
+                12.975816,
+                77.58744
+              ],
+              [
+                12.975808,
+                77.587439
+              ],
+              [
+                12.975773,
+                77.587421
+              ],
+              [
+                12.975746,
+                77.587407
+              ],
+              [
+                12.975699,
+                77.587355
+              ],
+              [
+                12.975671,
+                77.58729
+              ],
+              [
+                12.975667,
+                77.587219
+              ],
+              [
+                12.975684,
+                77.587157
+              ],
+              [
+                12.975476,
+                77.587052
+              ],
+              [
+                12.97511,
+                77.586907
+              ],
+              [
+                12.974495,
+                77.586667
+              ],
+              [
+                12.974425,
+                77.586641
+              ],
+              [
+                12.974189,
+                77.586572
+              ],
+              [
+                12.974071,
+                77.586556
+              ],
+              [
+                12.973985,
+                77.586551
+              ],
+              [
+                12.973346,
+                77.586633
+              ],
+              [
+                12.973241,
+                77.58665
+              ],
+              [
+                12.97313,
+                77.586668
+              ],
+              [
+                12.972938,
+                77.586698
+              ],
+              [
+                12.972701,
+                77.586733
+              ],
+              [
+                12.972595,
+                77.58675
+              ],
+              [
+                12.972521,
+                77.58676
+              ],
+              [
+                12.972241,
+                77.586797
+              ],
+              [
+                12.972207,
+                77.586802
+              ],
+              [
+                12.972018,
+                77.586826
+              ],
+              [
+                12.971441,
+                77.586901
+              ],
+              [
+                12.971411,
+                77.586904
+              ],
+              [
+                12.971301,
+                77.586918
+              ],
+              [
+                12.971285,
+                77.58692
+              ],
+              [
+                12.971237,
+                77.586928
+              ],
+              [
+                12.97082,
+                77.586992
+              ],
+              [
+                12.970337,
+                77.587054
+              ],
+              [
+                12.970186,
+                77.587072
+              ],
+              [
+                12.970037,
+                77.587092
+              ],
+              [
+                12.969867,
+                77.587118
+              ],
+              [
+                12.96977,
+                77.587131
+              ],
+              [
+                12.969334,
+                77.587193
+              ],
+              [
+                12.968962,
+                77.587245
+              ],
+              [
+                12.96882,
+                77.58726
+              ],
+              [
+                12.968463,
+                77.587305
+              ],
+              [
+                12.968321,
+                77.587318
+              ],
+              [
+                12.968195,
+                77.587339
+              ],
+              [
+                12.968152,
+                77.587344
+              ],
+              [
+                12.968126,
+                77.587346
+              ],
+              [
+                12.968066,
+                77.587361
+              ],
+              [
+                12.96806,
+                77.587363
+              ],
+              [
+                12.968031,
+                77.58738
+              ],
+              [
+                12.967958,
+                77.587431
+              ],
+              [
+                12.967823,
+                77.587606
+              ],
+              [
+                12.967806,
+                77.58771
+              ],
+              [
+                12.967797,
+                77.587877
+              ],
+              [
+                12.967784,
+                77.588116
+              ],
+              [
+                12.967776,
+                77.588255
+              ],
+              [
+                12.967779,
+                77.588384
+              ],
+              [
+                12.967729,
+                77.588551
+              ],
+              [
+                12.967667,
+                77.588639
+              ],
+              [
+                12.967614,
+                77.588692
+              ],
+              [
+                12.967587,
+                77.588721
+              ],
+              [
+                12.96751,
+                77.588757
+              ],
+              [
+                12.967391,
+                77.588812
+              ],
+              [
+                12.967296,
+                77.588857
+              ],
+              [
+                12.967251,
+                77.588876
+              ],
+              [
+                12.967165,
+                77.588912
+              ],
+              [
+                12.967154,
+                77.588918
+              ],
+              [
+                12.966711,
+                77.589129
+              ],
+              [
+                12.966499,
+                77.589231
+              ],
+              [
+                12.965731,
+                77.589604
+              ],
+              [
+                12.96551,
+                77.589723
+              ],
+              [
+                12.965426,
+                77.589731
+              ],
+              [
+                12.965206,
+                77.589676
+              ],
+              [
+                12.965116,
+                77.589655
+              ],
+              [
+                12.965018,
+                77.589633
+              ],
+              [
+                12.964974,
+                77.589625
+              ],
+              [
+                12.964919,
+                77.589613
+              ],
+              [
+                12.964671,
+                77.589549
+              ],
+              [
+                12.964518,
+                77.589511
+              ],
+              [
+                12.964256,
+                77.589453
+              ],
+              [
+                12.964107,
+                77.589416
+              ],
+              [
+                12.96374,
+                77.589326
+              ],
+              [
+                12.963494,
+                77.589266
+              ],
+              [
+                12.963329,
+                77.58922
+              ],
+              [
+                12.963301,
+                77.589247
+              ],
+              [
+                12.963262,
+                77.589285
+              ],
+              [
+                12.963016,
+                77.589523
+              ],
+              [
+                12.962959,
+                77.589621
+              ],
+              [
+                12.962946,
+                77.589646
+              ],
+              [
+                12.962875,
+                77.589788
+              ],
+              [
+                12.962862,
+                77.589813
+              ],
+              [
+                12.962822,
+                77.589905
+              ],
+              [
+                12.962814,
+                77.589924
+              ],
+              [
+                12.962784,
+                77.590032
+              ],
+              [
+                12.96269,
+                77.590464
+              ],
+              [
+                12.962674,
+                77.590613
+              ],
+              [
+                12.962654,
+                77.590788
+              ],
+              [
+                12.962624,
+                77.591048
+              ],
+              [
+                12.962526,
+                77.591801
+              ],
+              [
+                12.96251,
+                77.59191
+              ],
+              [
+                12.962489,
+                77.592057
+              ],
+              [
+                12.962471,
+                77.59218
+              ],
+              [
+                12.96241,
+                77.592541
+              ],
+              [
+                12.962399,
+                77.592606
+              ],
+              [
+                12.962357,
+                77.592851
+              ],
+              [
+                12.96234,
+                77.592947
+              ],
+              [
+                12.962301,
+                77.59322
+              ],
+              [
+                12.962267,
+                77.593457
+              ],
+              [
+                12.962257,
+                77.593717
+              ],
+              [
+                12.962278,
+                77.594195
+              ],
+              [
+                12.962298,
+                77.594314
+              ],
+              [
+                12.962322,
+                77.594419
+              ],
+              [
+                12.962339,
+                77.594509
+              ],
+              [
+                12.962356,
+                77.594572
+              ],
+              [
+                12.962185,
+                77.594638
+              ],
+              [
+                12.96174,
+                77.594471
+              ],
+              [
+                12.961343,
+                77.594318
+              ],
+              [
+                12.960815,
+                77.594115
+              ],
+              [
+                12.960439,
+                77.593958
+              ],
+              [
+                12.959811,
+                77.593731
+              ],
+              [
+                12.959529,
+                77.593629
+              ],
+              [
+                12.959455,
+                77.593561
+              ],
+              [
+                12.958432,
+                77.593195
+              ],
+              [
+                12.95804,
+                77.593048
+              ],
+              [
+                12.957971,
+                77.593022
+              ],
+              [
+                12.95765,
+                77.592894
+              ],
+              [
+                12.957603,
+                77.592877
+              ],
+              [
+                12.95731,
+                77.592768
+              ],
+              [
+                12.957235,
+                77.592742
+              ],
+              [
+                12.956747,
+                77.592558
+              ],
+              [
+                12.956108,
+                77.592318
+              ],
+              [
+                12.956037,
+                77.592291
+              ],
+              [
+                12.955954,
+                77.592259
+              ],
+              [
+                12.955817,
+                77.592204
+              ],
+              [
+                12.955772,
+                77.592186
+              ],
+              [
+                12.955733,
+                77.59217
+              ],
+              [
+                12.955674,
+                77.592249
+              ],
+              [
+                12.955067,
+                77.593037
+              ],
+              [
+                12.954718,
+                77.593454
+              ],
+              [
+                12.954445,
+                77.59351
+              ],
+              [
+                12.954308,
+                77.593665
+              ],
+              [
+                12.95384,
+                77.594189
+              ],
+              [
+                12.953649,
+                77.5944
+              ],
+              [
+                12.953124,
+                77.594982
+              ],
+              [
+                12.953001,
+                77.595127
+              ],
+              [
+                12.952699,
+                77.595479
+              ],
+              [
+                12.952177,
+                77.596089
+              ],
+              [
+                12.951789,
+                77.596545
+              ],
+              [
+                12.951427,
+                77.596954
+              ],
+              [
+                12.951023,
+                77.597411
+              ],
+              [
+                12.950657,
+                77.597833
+              ],
+              [
+                12.950272,
+                77.598261
+              ],
+              [
+                12.949922,
+                77.598656
+              ],
+              [
+                12.949541,
+                77.599106
+              ],
+              [
+                12.949163,
+                77.599541
+              ],
+              [
+                12.94889,
+                77.600247
+              ],
+              [
+                12.948614,
+                77.60107
+              ],
+              [
+                12.948438,
+                77.601596
+              ],
+              [
+                12.948415,
+                77.601746
+              ],
+              [
+                12.94844,
+                77.601843
+              ],
+              [
+                12.948494,
+                77.601966
+              ],
+              [
+                12.94851,
+                77.602115
+              ],
+              [
+                12.948507,
+                77.602268
+              ],
+              [
+                12.948407,
+                77.602555
+              ],
+              [
+                12.94839,
+                77.602603
+              ],
+              [
+                12.948352,
+                77.602692
+              ],
+              [
+                12.948194,
+                77.60264
+              ],
+              [
+                12.947789,
+                77.602535
+              ],
+              [
+                12.94757,
+                77.602477
+              ],
+              [
+                12.947455,
+                77.602464
+              ],
+              [
+                12.947195,
+                77.602462
+              ],
+              [
+                12.946445,
+                77.602522
+              ],
+              [
+                12.94622,
+                77.602541
+              ],
+              [
+                12.946142,
+                77.602552
+              ],
+              [
+                12.946069,
+                77.60256
+              ],
+              [
+                12.945541,
+                77.602614
+              ],
+              [
+                12.945172,
+                77.602671
+              ],
+              [
+                12.94506,
+                77.602692
+              ],
+              [
+                12.944916,
+                77.602714
+              ],
+              [
+                12.944664,
+                77.602789
+              ],
+              [
+                12.944557,
+                77.602819
+              ],
+              [
+                12.944412,
+                77.602852
+              ],
+              [
+                12.944368,
+                77.603529
+              ],
+              [
+                12.94436,
+                77.603677
+              ],
+              [
+                12.944285,
+                77.604422
+              ],
+              [
+                12.94407,
+                77.605702
+              ],
+              [
+                12.944047,
+                77.605819
+              ],
+              [
+                12.944027,
+                77.605918
+              ],
+              [
+                12.94401,
+                77.606049
+              ],
+              [
+                12.943997,
+                77.606186
+              ],
+              [
+                12.944015,
+                77.606468
+              ],
+              [
+                12.944045,
+                77.606984
+              ],
+              [
+                12.944049,
+                77.607372
+              ],
+              [
+                12.94405,
+                77.607399
+              ],
+              [
+                12.944056,
+                77.607553
+              ],
+              [
+                12.944046,
+                77.607641
+              ],
+              [
+                12.944044,
+                77.607726
+              ],
+              [
+                12.944041,
+                77.60788
+              ],
+              [
+                12.944026,
+                77.607918
+              ],
+              [
+                12.943996,
+                77.608473
+              ],
+              [
+                12.94399,
+                77.608674
+              ],
+              [
+                12.943984,
+                77.608862
+              ],
+              [
+                12.944184,
+                77.608852
+              ],
+              [
+                12.944111,
+                77.609395
+              ],
+              [
+                12.944115,
+                77.609493
+              ],
+              [
+                12.944098,
+                77.609565
+              ],
+              [
+                12.944046,
+                77.60978
+              ],
+              [
+                12.944032,
+                77.609837
+              ],
+              [
+                12.944011,
+                77.609924
+              ],
+              [
+                12.94396,
+                77.610139
+              ],
+              [
+                12.943917,
+                77.610356
+              ],
+              [
+                12.943883,
+                77.610512
+              ],
+              [
+                12.943694,
+                77.610838
+              ],
+              [
+                12.943654,
+                77.610906
+              ],
+              [
+                12.943432,
+                77.611641
+              ],
+              [
+                12.943414,
+                77.611843
+              ],
+              [
+                12.943395,
+                77.612054
+              ],
+              [
+                12.943345,
+                77.612232
+              ],
+              [
+                12.943253,
+                77.612561
+              ],
+              [
+                12.943162,
+                77.612835
+              ],
+              [
+                12.943056,
+                77.613107
+              ],
+              [
+                12.942946,
+                77.613221
+              ],
+              [
+                12.942797,
+                77.613632
+              ],
+              [
+                12.942696,
+                77.613963
+              ],
+              [
+                12.942556,
+                77.614272
+              ],
+              [
+                12.942548,
+                77.614288
+              ],
+              [
+                12.94244,
+                77.614505
+              ],
+              [
+                12.942323,
+                77.614739
+              ],
+              [
+                12.942253,
+                77.61488
+              ],
+              [
+                12.942196,
+                77.615015
+              ],
+              [
+                12.942102,
+                77.615236
+              ],
+              [
+                12.942087,
+                77.615263
+              ],
+              [
+                12.941945,
+                77.615517
+              ],
+              [
+                12.941854,
+                77.61568
+              ],
+              [
+                12.941798,
+                77.615935
+              ],
+              [
+                12.941781,
+                77.616015
+              ],
+              [
+                12.941774,
+                77.616197
+              ],
+              [
+                12.941469,
+                77.616213
+              ],
+              [
+                12.941145,
+                77.61621
+              ],
+              [
+                12.941119,
+                77.616554
+              ],
+              [
+                12.941082,
+                77.617315
+              ],
+              [
+                12.941087,
+                77.617618
+              ],
+              [
+                12.941087,
+                77.617768
+              ],
+              [
+                12.941058,
+                77.618003
+              ],
+              [
+                12.940946,
+                77.61844
+              ],
+              [
+                12.941121,
+                77.618579
+              ],
+              [
+                12.94125,
+                77.618651
+              ],
+              [
+                12.941311,
+                77.618704
+              ],
+              [
+                12.941204,
+                77.618931
+              ],
+              [
+                12.940908,
+                77.619478
+              ],
+              [
+                12.940746,
+                77.619777
+              ],
+              [
+                12.940664,
+                77.619932
+              ],
+              [
+                12.94053,
+                77.620182
+              ],
+              [
+                12.940504,
+                77.620231
+              ],
+              [
+                12.940556,
+                77.620272
+              ],
+              [
+                12.940909,
+                77.620616
+              ],
+              [
+                12.94124,
+                77.62101
+              ],
+              [
+                12.941301,
+                77.621087
+              ],
+              [
+                12.94142,
+                77.621236
+              ],
+              [
+                12.941625,
+                77.621499
+              ],
+              [
+                12.941854,
+                77.621795
+              ],
+              [
+                12.94187,
+                77.621816
+              ],
+              [
+                12.942296,
+                77.62238
+              ],
+              [
+                12.942449,
+                77.622593
+              ],
+              [
+                12.942486,
+                77.622641
+              ],
+              [
+                12.942527,
+                77.622686
+              ],
+              [
+                12.942569,
+                77.622732
+              ],
+              [
+                12.942525,
+                77.62278
+              ],
+              [
+                12.942473,
+                77.622848
+              ],
+              [
+                12.942325,
+                77.623025
+              ],
+              [
+                12.941256,
+                77.624153
+              ],
+              [
+                12.940964,
+                77.624441
+              ],
+              [
+                12.940953,
+                77.624452
+              ],
+              [
+                12.940487,
+                77.624931
+              ],
+              [
+                12.940027,
+                77.625335
+              ],
+              [
+                12.939906,
+                77.625421
+              ],
+              [
+                12.939819,
+                77.625485
+              ],
+              [
+                12.939337,
+                77.625715
+              ],
+              [
+                12.93886,
+                77.625918
+              ],
+              [
+                12.938404,
+                77.62613
+              ],
+              [
+                12.938222,
+                77.626238
+              ],
+              [
+                12.938052,
+                77.626372
+              ],
+              [
+                12.937673,
+                77.62667
+              ],
+              [
+                12.937447,
+                77.62684
+              ],
+              [
+                12.937425,
+                77.626858
+              ],
+              [
+                12.937333,
+                77.626937
+              ],
+              [
+                12.937249,
+                77.627005
+              ],
+              [
+                12.937197,
+                77.626942
+              ],
+              [
+                12.936973,
+                77.626666
+              ],
+              [
+                12.936861,
+                77.626529
+              ],
+              [
+                12.936085,
+                77.625543
+              ],
+              [
+                12.935289,
+                77.624608
+              ],
+              [
+                12.935201,
+                77.624499
+              ]
+            ],
+            "agentSummary": "OSRM Live Route from Bengaluru Central Relief Warehouse to Koramangala spans 17.7 km with a 22-minute ETA. Live floodwater depth or blockage is unverified, so confirm road passability with local responders before dispatch."
+          },
+          "deliveryProposal": {
+            "vehicleId": "veh-3",
+            "vehicleCode": "RN-VAN-03",
+            "driverName": "Suresh Gowda",
+            "vehicleType": "Heavy Cargo Van",
+            "agentSummary": "Assign Heavy Cargo Van RN-VAN-03 (4200kg capacity, Available) with driver Suresh Gowda for immediate relief delivery."
+          },
+          "generatedAt": "2026-12-10T05:46:36.627Z",
+          "poweredBy": "Gemini AI",
+          "approvalStatus": "Pending Admin Approval"
+        }
+      },
+      {
+        "id": "req-1",
+        "requesterName": "Inspector Ramesh Babu",
+        "contactNumber": "+91-98455-77001",
+        "locationName": "Bellandur Lake Relief Camp, Bengaluru",
+        "lat": 12.9275,
+        "lng": 77.6761,
+        "disasterType": "Flood",
+        "peopleAffected": 420,
+        "requiredSupplies": [
+          {
+            "category": "Drinking water",
+            "quantity": 90
+          },
+          {
+            "category": "Food packets",
+            "quantity": 80
+          },
+          {
+            "category": "Rescue equipment",
+            "quantity": 10
+          }
+        ],
+        "description": "420 residents evacuated to school upper floors; waterlogged access road requires 4x4 truck and potable water immediately.",
+        "urgency": "Critical",
+        "status": "Delivered",
+        "assignedOrg": "KSDMA Central Logistics",
+        "assignedWarehouseId": "wh-blr",
+        "assignedVehicleId": "veh-1",
+        "createdAt": "2026-12-10T04:14:26.271Z",
+        "updatedAt": "2026-12-10T05:46:52.503Z",
+        "isDemo": true,
+        "deliveredAt": "2026-12-10T05:46:52.503Z",
+        "responseTimeMinutes": 92
+      },
+      {
+        "id": "req-2",
+        "requesterName": "Dr. Ananya Kamath",
+        "contactNumber": "+91-94481-22310",
+        "locationName": "Ullal Coastal Primary Health Center, Mangaluru",
+        "lat": 12.8156,
+        "lng": 74.8615,
+        "disasterType": "Cyclone",
+        "peopleAffected": 310,
+        "requiredSupplies": [
+          {
+            "category": "Medicines",
+            "quantity": 40
+          },
+          {
+            "category": "First-aid kits",
+            "quantity": 25
+          },
+          {
+            "category": "Drinking water",
+            "quantity": 50
+          }
+        ],
+        "description": "Storm surge cut off coastal clinic power and sterile water supply. Urgent trauma kits and ORS medicines needed.",
+        "urgency": "Critical",
+        "status": "Delivered",
+        "assignedOrg": "Coastal Civil Defence Logistics",
+        "assignedWarehouseId": "wh-mlr",
+        "assignedVehicleId": "veh-2",
+        "createdAt": "2026-12-10T04:35:26.271Z",
+        "updatedAt": "2026-12-10T05:46:52.503Z",
+        "isDemo": true,
+        "deliveredAt": "2026-12-10T05:46:52.503Z",
+        "responseTimeMinutes": 71
+      },
+      {
+        "id": "req-3",
+        "requesterName": "Meenakshi Sundaram",
+        "contactNumber": "+91-99800-44519",
+        "locationName": "HSR Layout Sector 2 Low-Lying Block, Bengaluru",
+        "lat": 12.9121,
+        "lng": 77.6446,
+        "disasterType": "Flood",
+        "peopleAffected": 265,
+        "requiredSupplies": [
+          {
+            "category": "Drinking water",
+            "quantity": 60
+          },
+          {
+            "category": "Sanitation kits",
+            "quantity": 30
+          },
+          {
+            "category": "Medicines",
+            "quantity": 25
+          }
+        ],
+        "description": "Sewage backflow mixed with floodwater in basement shelters; urgent sanitation kits and pediatric medicines needed.",
+        "urgency": "Critical",
+        "status": "Under Review",
+        "createdAt": "2026-12-10T05:15:26.271Z",
+        "updatedAt": "2026-12-10T05:29:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "req-4",
+        "requesterName": "Father Thomas D’Souza",
+        "contactNumber": "+91-98442-61209",
+        "locationName": "Panambur Fisherman Shelter, Mangaluru",
+        "lat": 12.9482,
+        "lng": 74.8054,
+        "disasterType": "Cyclone",
+        "peopleAffected": 190,
+        "requiredSupplies": [
+          {
+            "category": "Food packets",
+            "quantity": 60
+          },
+          {
+            "category": "Blankets",
+            "quantity": 40
+          }
+        ],
+        "description": "Fishing families sheltered ahead of cyclone landfall; need hot/dry meal packs and blankets overnight.",
+        "urgency": "High",
+        "status": "Approved",
+        "assignedOrg": "Coastal Civil Defence Logistics",
+        "assignedWarehouseId": "wh-mlr",
+        "createdAt": "2026-12-10T03:49:26.271Z",
+        "updatedAt": "2026-12-10T05:04:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "req-5",
+        "requesterName": "Priya Venkatesh",
+        "contactNumber": "+91-98860-71234",
+        "locationName": "Koramangala Ejipura Community Hall, Bengaluru",
+        "lat": 12.9389,
+        "lng": 77.6305,
+        "disasterType": "Flood",
+        "peopleAffected": 160,
+        "requiredSupplies": [
+          {
+            "category": "Drinking water",
+            "quantity": 40
+          },
+          {
+            "category": "Blankets",
+            "quantity": 30
+          }
+        ],
+        "description": "Elderly citizens relocated from ground tenements need dry blankets and bottled water.",
+        "urgency": "High",
+        "status": "Delivered",
+        "assignedOrg": "Sahyadri Relief & Rapid Aid Foundation",
+        "assignedWarehouseId": "wh-blr",
+        "createdAt": "2026-12-10T01:39:26.271Z",
+        "updatedAt": "2026-12-10T04:24:26.271Z",
+        "deliveredAt": "2026-12-10T04:24:26.271Z",
+        "responseTimeMinutes": 165,
+        "isDemo": true
+      },
+      {
+        "id": "req-6",
+        "requesterName": "Bopanna Kariappa",
+        "contactNumber": "+91-94495-88211",
+        "locationName": "Madikeri Hilltop Shelter, Kodagu",
+        "lat": 12.4244,
+        "lng": 75.7382,
+        "disasterType": "Landslide",
+        "peopleAffected": 145,
+        "requiredSupplies": [
+          {
+            "category": "Blankets",
+            "quantity": 35
+          },
+          {
+            "category": "First-aid kits",
+            "quantity": 15
+          },
+          {
+            "category": "Rescue equipment",
+            "quantity": 8
+          }
+        ],
+        "description": "Mudslide blocked western approach road; temporary camp needs blankets, flashlights, and first-aid supplies.",
+        "urgency": "High",
+        "status": "In Transit",
+        "assignedOrg": "Sahyadri Relief & Rapid Aid Foundation",
+        "assignedWarehouseId": "wh-mys",
+        "assignedVehicleId": "veh-4",
+        "createdAt": "2026-12-10T03:09:26.271Z",
+        "updatedAt": "2026-12-10T05:25:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "req-7",
+        "requesterName": "Dr. Harish Acharya",
+        "contactNumber": "+91-98459-99301",
+        "locationName": "Surathkal Relief Ward, Coastal Karnataka",
+        "lat": 13.0086,
+        "lng": 74.7937,
+        "disasterType": "Cyclone",
+        "peopleAffected": 210,
+        "requiredSupplies": [
+          {
+            "category": "Medicines",
+            "quantity": 30
+          },
+          {
+            "category": "Food packets",
+            "quantity": 50
+          }
+        ],
+        "description": "High winds damaged clinic roof; relocating 210 evacuees to university gymnasium.",
+        "urgency": "High",
+        "status": "Submitted",
+        "createdAt": "2026-12-10T05:21:26.271Z",
+        "updatedAt": "2026-12-10T05:21:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "req-8",
+        "requesterName": "Lakshmi Narayanan",
+        "contactNumber": "+91-99450-12398",
+        "locationName": "Varthur Government School Camp, Bengaluru",
+        "lat": 12.9406,
+        "lng": 77.7469,
+        "disasterType": "Flood",
+        "peopleAffected": 95,
+        "requiredSupplies": [
+          {
+            "category": "Clothes",
+            "quantity": 40
+          },
+          {
+            "category": "Sanitation kits",
+            "quantity": 20
+          }
+        ],
+        "description": "Families arrived with wet clothing; need dry apparel packs and hygiene kits.",
+        "urgency": "Medium",
+        "status": "Submitted",
+        "createdAt": "2026-12-10T04:49:26.271Z",
+        "updatedAt": "2026-12-10T04:49:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "req-9",
+        "requesterName": "Manjunath Patil",
+        "contactNumber": "+91-94484-65421",
+        "locationName": "Nanjangud Riverside Ward, Mysuru",
+        "lat": 12.1197,
+        "lng": 76.6808,
+        "disasterType": "Flood",
+        "peopleAffected": 80,
+        "requiredSupplies": [
+          {
+            "category": "Drinking water",
+            "quantity": 30
+          },
+          {
+            "category": "Food packets",
+            "quantity": 25
+          }
+        ],
+        "description": "Rising Kabini river level prompting precautionary evacuation of 80 residents.",
+        "urgency": "Medium",
+        "status": "Delivered",
+        "assignedOrg": "Sahyadri Relief & Rapid Aid Foundation",
+        "assignedWarehouseId": "wh-mys",
+        "createdAt": "2026-12-10T00:29:26.271Z",
+        "updatedAt": "2026-12-10T03:29:26.271Z",
+        "deliveredAt": "2026-12-10T03:29:26.271Z",
+        "responseTimeMinutes": 180,
+        "isDemo": true
+      },
+      {
+        "id": "req-10",
+        "requesterName": "Savitha Alva",
+        "contactNumber": "+91-98804-55290",
+        "locationName": "Mulki School Transit Camp, Coastal Karnataka",
+        "lat": 13.0913,
+        "lng": 74.7931,
+        "disasterType": "Severe Storm",
+        "peopleAffected": 110,
+        "requiredSupplies": [
+          {
+            "category": "Food packets",
+            "quantity": 35
+          },
+          {
+            "category": "Drinking water",
+            "quantity": 35
+          }
+        ],
+        "description": "Storm-displaced commuters and local residents awaiting road clearance.",
+        "urgency": "Medium",
+        "status": "Delivered",
+        "assignedOrg": "Coastal Civil Defence Logistics",
+        "assignedWarehouseId": "wh-mlr",
+        "createdAt": "2026-12-10T00:59:26.271Z",
+        "updatedAt": "2026-12-10T04:04:26.271Z",
+        "deliveredAt": "2026-12-10T04:04:26.271Z",
+        "responseTimeMinutes": 185,
+        "isDemo": true
+      },
+      {
+        "id": "req-11",
+        "requesterName": "Nagaraj Urs",
+        "contactNumber": "+91-97400-34112",
+        "locationName": "Kushalnagar Relief Staging Point, Kodagu",
+        "lat": 12.4596,
+        "lng": 75.9571,
+        "disasterType": "Landslide",
+        "peopleAffected": 75,
+        "requiredSupplies": [
+          {
+            "category": "Blankets",
+            "quantity": 25
+          },
+          {
+            "category": "Clothes",
+            "quantity": 30
+          }
+        ],
+        "description": "Preventive shelter stocked for families moving down from landslide-prone estate slopes.",
+        "urgency": "Medium",
+        "status": "Approved",
+        "assignedOrg": "Sahyadri Relief & Rapid Aid Foundation",
+        "assignedWarehouseId": "wh-mys",
+        "createdAt": "2026-12-10T03:24:26.271Z",
+        "updatedAt": "2026-12-10T04:51:26.271Z",
+        "isDemo": true
+      },
+      {
+        "id": "req-12",
+        "requesterName": "Deepa Krishnan",
+        "contactNumber": "+91-98451-88912",
+        "locationName": "Bommanahalli Community Center, Bengaluru",
+        "lat": 12.9081,
+        "lng": 77.6247,
+        "disasterType": "Flood",
+        "peopleAffected": 105,
+        "requiredSupplies": [
+          {
+            "category": "First-aid kits",
+            "quantity": 12
+          },
+          {
+            "category": "Drinking water",
+            "quantity": 40
+          }
+        ],
+        "description": "Minor injuries from debris and waterlogging; requesting water bottles and first-aid kits.",
+        "urgency": "Medium",
+        "status": "Under Review",
+        "createdAt": "2026-12-10T04:57:26.271Z",
+        "updatedAt": "2026-12-10T05:19:26.271Z",
+        "isDemo": true
+      }
+    ],
+    "agents": [
+      {
+        "id": "weather",
+        "name": "Weather Intelligence Agent",
+        "specialty": "Meteorological Risk & Flood Zone Forecasting",
+        "status": "Active",
+        "currentTask": "Analyzing live telemetry across dis-1 (Bengaluru South-East Basin: 118mm rainfall, 94% humidity, Red Alert), dis-2 (Coastal Karnataka: 86mm rainfall, 78 km/h wind, Orange Cyclone Warning), and dis-3 (Kodagu: 64mm rainfall, 96% humidity, Yellow Watch).",
+        "latestDecision": "Escalate flood and runoff monitoring for dis-1 affecting 14,800 people and maintain gale-force coastal alerts for dis-2 affecting 9,200 people.",
+        "recommendation": "Prioritize amphibious and 4x4 dispatch in Bellandur, HSR, and Koramangala under Red Alert, and restrict ghat road convoys in Kodagu (dis-3) due to slope instability.",
+        "executionSource": "Live Gemini AI",
+        "executionDetail": "Gemini sweep (gemini-4-hydrogen) executed at 5:47:44 AM",
+        "timestamp": "2026-12-10T05:47:44.197Z"
+      },
+      {
+        "id": "supply",
+        "name": "Supply Management Agent",
+        "specialty": "Warehouse Stock Balancing & Shortage Prevention",
+        "status": "Active",
+        "currentTask": "Auditing inventory across wh-blr, wh-mys, and wh-mlr against open demand; flagged low stock on inv-water-mlr (100 vs min 110), inv-food-mlr (95 vs min 100), inv-food-mys (65 vs min 80), and inv-rescue-blr (38 vs min 40).",
+        "latestDecision": "Allocate 160 Drinking water, 100 Food packets, 55 Medicines, and 30 Sanitation kits from Bengaluru Central Relief Warehouse (wh-blr) to cover req-72561 and req-3.",
+        "recommendation": "Transfer 40 Food packets from wh-blr (qty 140) or replenish inv-food-mlr and inv-water-mlr at Mangaluru Relief Distribution Center before fulfilling req-4 and req-7.",
+        "executionSource": "Live Gemini AI",
+        "executionDetail": "Gemini sweep (gemini-4-hydrogen) executed at 5:47:44 AM",
+        "timestamp": "2026-12-10T05:47:44.197Z"
+      },
+      {
+        "id": "route",
+        "name": "Route Optimization Agent",
+        "specialty": "Corridor Safety, Detour Calculation & ETA Modeling",
+        "status": "Active",
+        "currentTask": "Optimizing dispatch corridors for available vehicles RN-VAN-03 (wh-blr, 4200kg) and RN-BOAT-05 (wh-mys, 2800kg), while tracking delayed RN-PKP-04 en route to Madikeri Hilltop Shelter (78%).",
+        "latestDecision": "Assign RN-VAN-03 from Bengaluru Central Relief Warehouse to a multi-stop loop covering Koramangala (req-72561) and HSR Layout Sector 2 (req-3), avoiding waterlogged Bellandur arteries.",
+        "recommendation": "Deploy RN-BOAT-05 from Mysuru Emergency Supply Center to Kushalnagar (req-11) or flood-cut zones, and reroute RN-PKP-04 via safer Kodagu approaches to complete req-6.",
+        "executionSource": "Live Gemini AI",
+        "executionDetail": "Gemini sweep (gemini-4-hydrogen) executed at 5:47:44 AM",
+        "timestamp": "2026-12-10T05:47:44.197Z"
+      },
+      {
+        "id": "emergency",
+        "name": "Emergency Request Agent",
+        "specialty": "Intake Triage, Severity Scoring & NGO Matching",
+        "status": "Active",
+        "currentTask": "Triaging 8 open requests totaling 1,185 affected people, including Critical requests req-72561 (Koramangala, 100 people) and req-3 (HSR Layout Sector 2, 265 people).",
+        "latestDecision": "Approve Critical flood requests req-72561 and req-3 immediately, and fast-track High-urgency cyclone request req-7 (Surathkal, 210 people) from Submitted to Approved.",
+        "recommendation": "Bundle req-72561 (100 water, 100 food, 30 medicines) and req-3 (60 water, 30 sanitation, 25 medicines) for immediate Bengaluru dispatch, while queuing req-12 (Bommanahalli, 105 people).",
+        "executionSource": "Live Gemini AI",
+        "executionDetail": "Gemini sweep (gemini-4-hydrogen) executed at 5:47:44 AM",
+        "timestamp": "2026-12-10T05:47:44.197Z"
+      },
+      {
+        "id": "delivery",
+        "name": "Delivery Coordination Agent",
+        "specialty": "Fleet Dispatch, Driver Telemetry & Delivery Confirmation",
+        "status": "Active",
+        "currentTask": "Coordinating fleet handoffs for RN-TRK-01 (Delivered at Bellandur Lake Relief Camp), RN-AMB-02 (Delivered at Ullal Coastal Evacuation Zone), and active transit RN-PKP-04.",
+        "latestDecision": "Recall RN-TRK-01 (3500kg) to wh-blr for reloading toward req-12 (Bommanahalli) and req-8 (Varthur), while holding RN-AMB-02 (1200kg) near Mangaluru for req-7 medical delivery.",
+        "recommendation": "Confirm receipt of req-6 (35 blankets, 15 first-aid, 8 rescue) upon RN-PKP-04 arrival at Madikeri Hilltop Shelter and dispatch RN-VAN-03 within 30 minutes for Critical Bengaluru requests.",
+        "executionSource": "Live Gemini AI",
+        "executionDetail": "Gemini sweep (gemini-4-hydrogen) executed at 5:47:44 AM",
+        "timestamp": "2026-12-10T05:47:44.197Z"
+      }
+    ],
+    "notifications": [
+      {
+        "id": "not-1796881612503-746",
+        "timestamp": "2026-12-10T05:46:52.503Z",
+        "read": false,
+        "type": "delivery_success",
+        "title": "Delivery Completed: Ullal Coastal Primary Health Center, Mangaluru",
+        "message": "RN-AMB-02 (Meera Shetty) arrived and completed relief delivery for req-2.",
+        "relatedId": "req-2"
+      },
+      {
+        "id": "not-1796881612503-82",
+        "timestamp": "2026-12-10T05:46:52.503Z",
+        "read": false,
+        "type": "delivery_success",
+        "title": "Delivery Completed: Bellandur Lake Relief Camp, Bengaluru",
+        "message": "RN-TRK-01 (Arjun Nair) arrived and completed relief delivery for req-1.",
+        "relatedId": "req-1"
+      },
+      {
+        "id": "not-1796881596628-999",
+        "timestamp": "2026-12-10T05:46:36.628Z",
+        "read": false,
+        "type": "critical_request",
+        "title": "Critical Emergency Request: Koramangala, Bengaluru",
+        "message": "100 people affected (Flood). AI agents prepared dispatch plan awaiting Admin approval.",
+        "relatedId": "req-72561"
+      },
+      {
+        "id": "not-1",
+        "type": "critical_request",
+        "title": "New Critical Request: HSR Layout Sector 2",
+        "message": "265 residents affected by contaminated floodwater. Request req-3 awaits Admin dispatch approval.",
+        "timestamp": "2026-12-10T05:29:26.271Z",
+        "read": false,
+        "relatedId": "req-3"
+      },
+      {
+        "id": "not-2",
+        "type": "low_inventory",
+        "title": "Low Inventory Warning: Rescue Equipment & Food Packets",
+        "message": "Bengaluru Rescue Equipment (38/40) and Mangaluru Food Packets (95/100) are below safety threshold.",
+        "timestamp": "2026-12-10T05:27:26.271Z",
+        "read": false,
+        "relatedId": "inv-rescue-blr"
+      },
+      {
+        "id": "not-3",
+        "type": "vehicle_delay",
+        "title": "Vehicle RN-PKP-04 Delayed on Ghat Section",
+        "message": "Rapid Supply Pickup en route to Madikeri slowed to 16 km/h due to mudslide clearance.",
+        "timestamp": "2026-12-10T05:25:26.271Z",
+        "read": false,
+        "relatedId": "veh-4"
+      },
+      {
+        "id": "not-4",
+        "type": "weather_alert",
+        "title": "Severe Weather Alert: Coastal Karnataka Cyclone Watch",
+        "message": "Sustained wind gusts of 78 km/h and 86 mm rainfall recorded near Mangaluru sector.",
+        "timestamp": "2026-12-10T05:19:26.271Z",
+        "read": false,
+        "relatedId": "dis-2"
+      },
+      {
+        "id": "not-5",
+        "type": "pending_approval",
+        "title": "Pending Approval: Surathkal Cyclone Relief (req-7)",
+        "message": "210 evacuees require 30 medicine kits and 50 food packets from Mangaluru hub.",
+        "timestamp": "2026-12-10T05:21:26.271Z",
+        "read": false,
+        "relatedId": "req-7"
+      },
+      {
+        "id": "not-6",
+        "type": "delivery_success",
+        "title": "Delivery Completed: Ejipura Community Hall",
+        "message": "40 drinking water cases and 30 thermal blankets confirmed delivered to 160 residents.",
+        "timestamp": "2026-12-10T04:24:26.271Z",
+        "read": true,
+        "relatedId": "req-5"
+      }
+    ],
+    "activities": [
+      {
+        "id": "act-1796881664197-420",
+        "timestamp": "2026-12-10T05:47:44.197Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Executed 5-Agent Gemini Logistics Sweep (5/5 updated)",
+        "category": "ai_agent",
+        "detail": "weather: OK | emergency: OK | supply: OK | route: OK | delivery: OK"
+      },
+      {
+        "id": "act-1796881633753-273",
+        "timestamp": "2026-12-10T05:47:13.753Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Executed Weather Intelligence Agent via Gemini AI",
+        "category": "ai_agent",
+        "detail": "Classify Koramangala, Bengaluru as Critical Priority for immediate flood response and waterlogging mitigation."
+      },
+      {
+        "id": "act-1796881628302-192",
+        "timestamp": "2026-12-10T05:47:08.302Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Executed Delivery Coordination Agent via Gemini AI",
+        "category": "ai_agent",
+        "detail": "Assign RN-VAN-03 (Heavy Cargo Van) immediately to req-72561."
+      },
+      {
+        "id": "act-1796881621423-876",
+        "timestamp": "2026-12-10T05:47:01.423Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Executed Route Optimization Agent via Gemini AI",
+        "category": "ai_agent",
+        "detail": "Dispatch from Bengaluru Central Relief Warehouse via OSRM Live Route (17.7 km, 22 min ETA)."
+      },
+      {
+        "id": "act-1796881612503-26",
+        "timestamp": "2026-12-10T05:46:52.503Z",
+        "actor": "Delivery Coordination Agent",
+        "action": "Completed simulated delivery for req-2",
+        "category": "delivery",
+        "detail": "RN-AMB-02 arrived at Ullal Coastal Primary Health Center, Mangaluru."
+      },
+      {
+        "id": "act-1796881612503-284",
+        "timestamp": "2026-12-10T05:46:52.503Z",
+        "actor": "Delivery Coordination Agent",
+        "action": "Completed simulated delivery for req-1",
+        "category": "delivery",
+        "detail": "RN-TRK-01 arrived at Bellandur Lake Relief Camp, Bengaluru."
+      },
+      {
+        "id": "act-1796881611834-53",
+        "timestamp": "2026-12-10T05:46:51.834Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Executed Supply Management Agent via Gemini AI",
+        "category": "ai_agent",
+        "detail": "Approved full allocation from Bengaluru Central Relief Warehouse. All requested quantities are currently in stock, though food packets will drop below the minimum threshold (40 remaining vs. 100 threshold) post-dispatch."
+      },
+      {
+        "id": "act-1796881604436-328",
+        "timestamp": "2026-12-10T05:46:44.436Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Executed Emergency Request Agent via Gemini AI",
+        "category": "ai_agent",
+        "detail": "Approve and prioritize immediate dispatch"
+      },
+      {
+        "id": "act-1796881596628-805",
+        "timestamp": "2026-12-10T05:46:36.628Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Submitted emergency request req-72561",
+        "category": "ai_agent",
+        "detail": "4-Agent workflow proposed Bengaluru Central Relief Warehouse + RN-VAN-03 (Gemini AI)."
+      },
+      {
+        "id": "act-1796881497306-289",
+        "timestamp": "2026-12-10T05:44:57.306Z",
+        "actor": "Dr. Kavitha Rao",
+        "action": "Reset demo scenario data",
+        "category": "disaster",
+        "detail": "Restored initial Karnataka disaster demo dataset."
+      },
+      {
+        "id": "act-1",
+        "timestamp": "2026-12-10T05:34:26.271Z",
+        "actor": "Delivery Coordination Agent",
+        "action": "Flagged vehicle delay on RN-PKP-04",
+        "category": "delivery",
+        "detail": "Madikeri hillside delivery slowed by debris clearance; ETA extended by 22 mins."
+      },
+      {
+        "id": "act-2",
+        "timestamp": "2026-12-10T05:27:26.271Z",
+        "actor": "Dr. Kavitha Rao (Admin)",
+        "action": "Dispatched RN-TRK-01 to Bellandur Lake Camp",
+        "category": "dispatch",
+        "detail": "Approved 90 water bottles, 80 food packets, and 10 rescue sets from Bengaluru Central Warehouse."
+      },
+      {
+        "id": "act-3",
+        "timestamp": "2026-12-10T05:15:26.271Z",
+        "actor": "Emergency Request Agent",
+        "action": "Triaged req-3 (HSR Sector 2) as Critical",
+        "category": "ai_agent",
+        "detail": "265 residents exposed to contaminated floodwater; proposed Bengaluru Central allocation."
+      },
+      {
+        "id": "act-4",
+        "timestamp": "2026-12-10T04:24:26.271Z",
+        "actor": "Sahyadri Relief NGO",
+        "action": "Completed delivery to Ejipura Community Hall",
+        "category": "delivery",
+        "detail": "Confirmed handoff of water and blankets for 160 flood-affected elderly residents."
+      }
+    ]
+  },
+  "userRecords": [
+    {
+      "id": "usr-admin-1",
+      "name": "Dr. Kavitha Rao",
+      "email": "admin@rescuenet.gov.in",
+      "password": "demo-password",
+      "role": "ADMIN",
+      "organization": "Karnataka State Disaster Management Authority",
+      "assignedRegion": "Statewide Command (Bengaluru HQ)",
+      "active": true,
+      "createdAt": "2026-12-09T05:39:26.271Z",
+      "isDemo": true
+    },
+    {
+      "id": "usr-ngo-1",
+      "name": "Rohan Deshmukh",
+      "email": "ngo@rescuenet.org",
+      "password": "demo-password",
+      "role": "RELIEF_ORGANIZATION",
+      "organization": "Sahyadri Relief & Rapid Aid Foundation",
+      "assignedRegion": "Bengaluru & Mysuru Corridor",
+      "active": true,
+      "createdAt": "2026-12-09T09:39:26.271Z",
+      "isDemo": true
+    },
+    {
+      "id": "usr-vol-1",
+      "name": "Arjun Nair",
+      "email": "volunteer@rescuenet.org",
+      "password": "demo-password",
+      "role": "VOLUNTEER",
+      "organization": "Civil Defence Rapid Transport Unit",
+      "assignedRegion": "Bengaluru East & Coastal Express",
+      "active": true,
+      "createdAt": "2026-12-09T14:39:26.271Z",
+      "isDemo": true
+    }
+  ]
+}
